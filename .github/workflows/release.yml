@@ -32,5 +32,4 @@ jobs:
             --verify-tag \
             --title "$GITHUB_REF_NAME" \
             --generate-notes \
-            --draft \
             manifest.json theme.css

@@ -2,6 +2,8 @@
 
 A dark-mode-only theme for [Obsidian](https://obsidian.md/), derived from [Border](https://github.com/Akifyss/obsidian-border).
 
+![RabbitHole screenshot](screenshot.png)
+
 ## Features
 
 - **Dark mode only**: Focused dark palette inherited from Border for comfortable long-form reading and writing.
