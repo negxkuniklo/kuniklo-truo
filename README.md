@@ -19,9 +19,9 @@ Malhela-nur etoso por [Obsidian](https://obsidian.md/), derivita de [Border](htt
   - Pligrandigita klakareo por faldi/malfaldi titolojn, kovranta kaj la faldsagon kaj la etikedon `H1`–`H6`.
 - **Legebla linia kodo**: Verda koloro por linia kodo (`--inline-code-normal`), por klare distingi ĝin de la ĉirkaŭa teksto.
 - **Kuniklaj kaj lunaj motivoj**:
-  - Fenestraj regbutonoj en lunfazoj (krescento por minimumigi, plenluno por maksimumigi, duonluno por restarigi, novluno por fermi) kun milda pala ora brilo ĉe musŝvebo.
-  - Karota silueto por la langetferma butono kun oranĝa akcento ĉe musŝvebo.
-  - Minimumisma kunikla vizaĝsilueto sur la nova-langeta ekrano kaj eta kuniklo-kun-karoto sur la statobreto.
+  - Fenestraj regbutonoj en lunfazoj (krescento por minimumigi, plenluno por maksimumigi, duonluno por restarigi, novluno por fermi) kun milda pala ora brilo ĉe musŝvebo, plus subtila krescento en la poŝtelefona notkapo.
+  - Karota silueto por la langetferma butono (kaj sur labortablo kaj en la poŝtelefona langetŝaltilo) kun oranĝa akcento.
+  - Minimumisma kunikla vizaĝsilueto sur la nova-langeta ekrano kaj en la maldekstra poŝtelefona tirmenuo, scivolema kuniklo sur malplenaj serĉo-/panel-ekranoj, elrigardanta kuniklo super la rapida ŝaltilo / komandpaletro, kaj eta kuniklo-kun-karoto sur la statobreto (kaj sur la poŝtelefona malsupra navigbreto) — ĉiuj poŝtelefonaj/kromaj motivoj estas aparte malŝalteblaj per Style Settings.
 - **Subteno por Style Settings**: Kongrua kun la kromaĵo [Style Settings](https://github.com/mgmeyers/obsidian-style-settings).
 
 ### Rekomendataj kunul-kromaĵoj
@@ -61,9 +61,9 @@ Malhela-nur etoso por [Obsidian](https://obsidian.md/), derivita de [Border](htt
   - 折りたたみボタン（`>`）だけでなく `H1`〜`H6` ラベル部分も含めてクリック判定を広げ、見出しの開閉を操作しやすくしています。
 - **読みやすいインラインコード**: インラインコード（`--inline-code-normal`）をグリーン系にし、本文との視認性を高めています。
 - **うさぎと月のモチーフ**:
-  - ウィンドウ操作ボタンを月の満ち欠け（最小化＝三日月、最大化＝満月、元に戻す＝半月、閉じる＝新月）にし、ホバー時に薄金色にほのかに光ります。
-  - タブを閉じるボタンをニンジンのシルエットにし、ホバー時にオレンジに色づきます。
-  - 新規タブ画面の中央にデフォルメされたうさぎ顔のシルエット、ステータスバー左端にうさぎとニンジンのワンポイントを配置しています。
+  - ウィンドウ操作ボタンを月の満ち欠け（最小化＝三日月、最大化＝満月、元に戻す＝半月、閉じる＝新月）にし、ホバー時に薄金色にほのかに光ります（スマホ版ではノート上部タイトルバーに控えめな三日月を表示）。
+  - タブを閉じるボタンをニンジンのシルエットにし、デスクトップ版・スマホのタブ一覧の両方でホバー／タップ時にオレンジに色づきます。
+  - 新規タブ画面やスマホの左ドロワーにうさぎ顔のシルエット、検索0件などの空表示に首をかしげるうさぎ、クイック切替／コマンドパレットの上端に穴から覗くうさぎ、ステータスバー左端（スマホ版では下部ナビバー上辺）にうさぎとニンジンのワンポイントを配置しています（Style Settings から個別オフ可能）。
 - **Style Settings 対応**: [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) プラグインによる細かな調整に対応しています。
 
 ### 併用おすすめプラグイン
@@ -103,9 +103,9 @@ A dark-mode-only theme for [Obsidian](https://obsidian.md/), derived from [Borde
   - Expanded fold-toggle hit area covering both the fold arrow and the `H1`–`H6` badge for effortless collapsing and expanding.
 - **Readable inline code**: Green inline code colour (`--inline-code-normal`) for quick visual separation from surrounding prose.
 - **Rabbit & moon motifs**:
-  - Moon-phase window controls (crescent for minimise, full moon for maximise, half moon for restore, new moon for close) with a soft pale-gold lunar glow on hover.
-  - Carrot silhouette tab close buttons with an orange hover accent.
-  - Minimalist rabbit silhouette on the new-tab screen and a small rabbit-and-carrot accent on the status bar.
+  - Moon-phase window controls (crescent for minimise, full moon for maximise, half moon for restore, new moon for close) with a soft pale-gold lunar glow on hover, plus a subtle crescent moon in the mobile note header.
+  - Carrot silhouette tab close buttons on both desktop tabs and the mobile tab switcher with an orange hover/active accent.
+  - Minimalist rabbit silhouette on the new-tab screen and mobile left drawer, a curious rabbit on empty search/pane states, a rabbit peeking over the quick switcher and command palette, and a small rabbit-and-carrot accent on the desktop status bar and mobile bottom navbar (individually toggleable via Style Settings).
 - **Style Settings support**: Compatible with the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin.
 
 ### Recommended Companion Plugins
