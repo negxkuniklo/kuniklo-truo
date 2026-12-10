@@ -2377,7 +2377,7 @@ settings:
         description: Accepts any CSS font-size value
         description.zh: 接受任何 CSS font-size 值
 		type: variable-text
-		default: 1.5em
+		default: 1.60em
 	- 
         id: inline-title-weight
         title: inline title weight
@@ -2440,7 +2440,7 @@ settings:
         description: Accepts any CSS font-size value
         description.zh: 接受任何 CSS font-size 值
 		type: variable-text
-		default: 1.5em
+		default: 1.60em
 	- 
         id: h1-weight
         title: H1 font weight
@@ -2503,7 +2503,7 @@ settings:
         description: Accepts any CSS font-size value
         description.zh: 接受任何 CSS font-size 值
 		type: variable-text
-		default: 1.425em
+		default: 1.44em
 	- 
         id: h2-weight
         title: H2 font weight
@@ -2566,7 +2566,7 @@ settings:
         description: Accepts any CSS font-size value
         description.zh: 接受任何 CSS font-size 值
 		type: variable-text
-		default: 1.35em
+		default: 1.30em
 	- 
         id: h3-weight
         title: H3 font weight
@@ -2629,7 +2629,7 @@ settings:
         description: Accepts any CSS font-size value
         description.zh: 接受任何 CSS font-size 值
 		type: variable-text
-		default: 1.275em
+		default: 1.19em
 	- 
         id: h4-weight
         title: H4 font weight
@@ -2692,7 +2692,7 @@ settings:
         description: Accepts any CSS font-size value
         description.zh: 接受任何 CSS font-size 值
 		type: variable-text
-		default: 1.2em
+		default: 1.11em
 	- 
         id: h5-weight
         title: H5 font weight
@@ -2755,7 +2755,7 @@ settings:
         description: Accepts any CSS font-size value
         description.zh: 接受任何 CSS font-size 值
 		type: variable-text
-		default: 1.125em
+		default: 1.05em
 	- 
         id: h6-weight
         title: H6 font weight
@@ -6936,12 +6936,12 @@ body {
     --h4-line-height: 1.4;
     --h5-line-height: var(--line-height-normal);
     --h6-line-height: var(--line-height-normal);
-    --h1-size: 1.5em;
-    --h2-size: 1.425em;
-    --h3-size: 1.35em;
-    --h4-size: 1.275em;
-    --h5-size: 1.2em;
-    --h6-size: 1.125em;
+    --h1-size: 1.60em;
+    --h2-size: 1.44em;
+    --h3-size: 1.30em;
+    --h4-size: 1.19em;
+    --h5-size: 1.11em;
+    --h6-size: 1.05em;
     --h1-style: normal;
     --h2-style: normal;
     --h3-style: normal;
@@ -6987,22 +6987,107 @@ body:not(.is-phone):not(.inline-title-divider-remove) .inline-title:not(.mk-inli
     border-top: 1px solid var(--divider-color);
 }
 
+body {
+    --heading-badge-width: 2.35rem;
+}
+
 .markdown-rendered>:is(h1, h2, h3, h4, h5, h6),
 .markdown-preview-sizer>div>:is(h1, h2, h3, h4, h5, h6) {
     position: relative;
 }
 
-body:not(.heading-indicator-off) .markdown-preview-view .heading-collapse-indicator {
-    transform: translateX(-16px);
-}
-
-body:not(.heading-indicator-off) .is-live-preview .HyperMD-header .collapse-indicator.collapse-icon {
-    transform: translateX(-8px);
-}
-
 body:not(.heading-indicator-off) .markdown-rendered>:is(h1, h2, h3, h4, h5, h6),
 body:not(.heading-indicator-off) .markdown-preview-sizer>div>:is(h1, h2, h3, h4, h5, h6) {
-    text-indent: 9px;
+    padding-inline-start: var(--heading-badge-width);
+}
+
+/* Expand fold hit area across both ">" and "H1".."H6" */
+body:not(.heading-indicator-off) .markdown-preview-view :is(h1, h2, h3, h4, h5, h6)>.heading-collapse-indicator {
+    position: absolute;
+    inset-inline-start: -1.35rem;
+    top: 0;
+    bottom: 0;
+    height: auto;
+    width: calc(1.35rem + var(--heading-badge-width) - 0.35rem);
+    margin: 0;
+    padding: 0;
+    padding-inline-start: 0.15rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    transform: none;
+    z-index: 2;
+    cursor: pointer;
+}
+
+body:not(.heading-indicator-off) .is-live-preview .HyperMD-header {
+    position: relative;
+}
+
+body:not(.heading-indicator-off) .is-live-preview .HyperMD-header .cm-fold-indicator {
+    position: absolute;
+    inset-inline-start: -1.35rem;
+    top: auto;
+    bottom: 0;
+    height: 1.3em;
+    height: 1lh;
+    width: calc(1.35rem + var(--heading-badge-width) - 0.35rem);
+    margin: 0;
+    padding: 0;
+    z-index: 2;
+}
+
+body:not(.heading-indicator-off) .is-live-preview .HyperMD-header .cm-fold-indicator .collapse-indicator.collapse-icon {
+    position: static;
+    inset: auto;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    padding-inline-start: 0.15rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: flex-start;
+    transform: none;
+    cursor: pointer;
+}
+
+body:not(.heading-indicator-off) .is-live-preview :is(.HyperMD-header-1, .HyperMD-header-2, .HyperMD-header-3, .HyperMD-header-4, .HyperMD-header-5, .HyperMD-header-6)::before,
+body:not(.heading-indicator-off) .markdown-rendered>:is(h1, h2, h3, h4, h5, h6)::before,
+body:not(.heading-indicator-off) .markdown-preview-sizer>div>:is(h1, h2, h3, h4, h5, h6)::before {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    width: var(--heading-badge-width);
+    font-family: var(--font-monospace);
+    font-size: 0.65rem;
+    font-weight: 600;
+    font-style: normal;
+    line-height: 1;
+    letter-spacing: 0.02em;
+    text-transform: none;
+    color: var(--heading-indicator-color);
+    opacity: 0.65;
+    border-left: 3px solid var(--heading-indicator-color);
+    padding: 0.14rem 0.45rem 0.14rem 0.35rem;
+    vertical-align: middle;
+    transform: translateY(-0.08em);
+    transition: opacity 0.12s ease;
+    user-select: none;
+}
+
+body:not(.heading-indicator-off) .markdown-rendered>:is(h1, h2, h3, h4, h5, h6)::before,
+body:not(.heading-indicator-off) .markdown-preview-sizer>div>:is(h1, h2, h3, h4, h5, h6)::before {
+    position: absolute;
+    inset-inline-start: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+body:not(.heading-indicator-off) .is-live-preview .HyperMD-header:has(.collapse-indicator:hover)::before,
+body:not(.heading-indicator-off) .markdown-rendered>:is(h1, h2, h3, h4, h5, h6):has(.heading-collapse-indicator:hover)::before,
+body:not(.heading-indicator-off) .markdown-preview-sizer>div>:is(h1, h2, h3, h4, h5, h6):has(.heading-collapse-indicator:hover)::before {
+    opacity: 1;
 }
 
 @media print {
@@ -7010,8 +7095,24 @@ body:not(.heading-indicator-off) .markdown-preview-sizer>div>:is(h1, h2, h3, h4,
         position: relative;
     }
 
-    body:not(.heading-indicator-off) :is(h1, h2, h3, h4, h5, h6) {
-        text-indent: 9px;
+    body:not(.heading-indicator-off) :is(h1, h2, h3, h4, h5, h6)::before {
+        box-sizing: border-box;
+        display: inline-flex;
+        align-items: center;
+        width: var(--heading-badge-width);
+        font-family: var(--font-monospace);
+        font-size: 0.65rem;
+        font-weight: 600;
+        font-style: normal;
+        line-height: 1;
+        letter-spacing: 0.02em;
+        text-transform: none;
+        color: var(--heading-indicator-color);
+        opacity: 0.65;
+        border-left: 3px solid var(--heading-indicator-color);
+        padding: 0.14rem 0.45rem 0.14rem 0.35rem;
+        vertical-align: middle;
+        transform: translateY(-0.08em);
     }
 }
 
@@ -7022,37 +7123,18 @@ h1,
 .inline-title[data-level='1'],
 .HyperMD-list-line .cm-header-1 {
     text-transform: var(--h1-text-transform);
+    --heading-indicator-color: var(--h1-accent-color);
 }
 
 .h1-color-designated {
     --h1-color: var(--h1-accent-color) !important;
 }
 
-body:not(.heading-indicator-off) .is-live-preview .HyperMD-header-1::before {
-    margin-right: 6px;
-    content: " ";
-    display: inline-block;
-    width: 3px;
-    height: calc(1.2em - 8px);
-    border-radius: var(--radius-m);
-    background-color: var(--h1-accent-color);
-    transform: translateY(4px);
-}
-
+body:not(.heading-indicator-off) .is-live-preview .HyperMD-header-1::before,
 body:not(.heading-indicator-off) .markdown-rendered>h1::before,
 body:not(.heading-indicator-off) .markdown-preview-sizer>div>h1::before {
-    margin-right: 6px;
-    content: " ";
-    display: inline-block;
-    width: 3px;
-    height: calc(1.2em - 8px);
-    border-radius: var(--radius-m);
-    background-color: var(--h1-accent-color);
-    position: absolute;
-    top: 4px;
-    left: 0px;
+    content: "H1";
 }
-
 
 body.h1-divider-on :is(.markdown-preview-sizer>div>h1, .markdown-rendered>h1, .HyperMD-header-1>.cm-header-1)::after {
     content: "";
@@ -7067,16 +7149,7 @@ body.h1-divider-on :is(.markdown-preview-sizer>div>h1, .markdown-rendered>h1, .H
 
 @media print {
     body:not(.heading-indicator-off) h1::before {
-        margin-right: 6px;
-        content: " ";
-        display: inline-block;
-        width: 3px;
-        height: calc(1.2em - 8px);
-        border-radius: var(--radius-m);
-        background-color: var(--h1-accent-color);
-        position: absolute;
-        top: 4px;
-        left: 0px;
+        content: "H1";
     }
 
     body.h1-divider-on h1::after {
@@ -7091,56 +7164,30 @@ body.h1-divider-on :is(.markdown-preview-sizer>div>h1, .markdown-rendered>h1, .H
     }
 }
 
-body:not(.collapse-icon-restore) .is-live-preview .HyperMD-header-1 .collapse-indicator.collapse-icon svg,
-body:not(.collapse-icon-restore) :is(.markdown-rendered, .markdown-preview-view) h1 .collapse-indicator.collapse-icon svg {
-    transform: translateX(0px);
-    background-color: currentColor;
-    -webkit-mask-image: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8"?><svg id="svg0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><defs><style>.cls-1{fill:none;}</style></defs><rect class="cls-1" width="10" height="10"/><path d="M0,1H1.18v3.43H3.53V1h1.18V9h-1.18v-3.43H1.18v3.43H0V1ZM6.47,9v-1.14h1.18V2.32l-1.47,.82V1.82l1.47-.82h1.18V7.86h1.18v1.14h-3.53Z"/></svg>')
-}
-
-body:not(.collapse-icon-restore) .is-live-preview .HyperMD-header-1 .is-collapsed .collapse-indicator.collapse-icon svg,
-body:not(.collapse-icon-restore) :is(.markdown-rendered, .markdown-preview-view) .is-collapsed h1 .collapse-indicator.collapse-icon svg {
-    background-color: var(--h1-accent-color);
+.is-live-preview .HyperMD-header-1 .is-collapsed .collapse-indicator.collapse-icon svg,
+:is(.markdown-rendered, .markdown-preview-view) .is-collapsed h1 .collapse-indicator.collapse-icon svg {
     color: var(--h1-accent-color);
 }
 
+/* h2 */
 h2,
 .markdown-rendered h2,
 .HyperMD-header-2,
 .inline-title[data-level='2'],
 .HyperMD-list-line .cm-header-2 {
     text-transform: var(--h2-text-transform);
+    --heading-indicator-color: var(--h2-accent-color);
 }
 
 .h2-color-designated {
     --h2-color: var(--h2-accent-color) !important;
 }
 
-body:not(.heading-indicator-off) .is-live-preview .HyperMD-header-2::before {
-    margin-right: 6px;
-    content: " ";
-    display: inline-block;
-    width: 3px;
-    height: calc(1.2em - 8px);
-    border-radius: var(--radius-m);
-    background-color: var(--h2-accent-color);
-    transform: translateY(4px);
-}
-
+body:not(.heading-indicator-off) .is-live-preview .HyperMD-header-2::before,
 body:not(.heading-indicator-off) .markdown-rendered>h2::before,
 body:not(.heading-indicator-off) .markdown-preview-sizer>div>h2::before {
-    margin-right: 6px;
-    content: " ";
-    display: inline-block;
-    width: 3px;
-    height: calc(1.2em - 8px);
-    border-radius: var(--radius-m);
-    background-color: var(--h2-accent-color);
-    position: absolute;
-    top: 4px;
-    left: 0px;
+    content: "H2";
 }
-
 
 body.h2-divider-on :is(.markdown-preview-sizer>div>h2, .markdown-rendered>h2, .HyperMD-header-2>.cm-header-2)::after {
     content: "";
@@ -7155,16 +7202,7 @@ body.h2-divider-on :is(.markdown-preview-sizer>div>h2, .markdown-rendered>h2, .H
 
 @media print {
     body:not(.heading-indicator-off) h2::before {
-        margin-right: 6px;
-        content: " ";
-        display: inline-block;
-        width: 3px;
-        height: calc(1.2em - 8px);
-        border-radius: var(--radius-m);
-        background-color: var(--h2-accent-color);
-        position: absolute;
-        top: 4px;
-        left: 0px;
+        content: "H2";
     }
 
     body.h2-divider-on h2::after {
@@ -7179,54 +7217,29 @@ body.h2-divider-on :is(.markdown-preview-sizer>div>h2, .markdown-rendered>h2, .H
     }
 }
 
-body:not(.collapse-icon-restore) .is-live-preview .HyperMD-header-2 .collapse-indicator.collapse-icon svg,
-body:not(.collapse-icon-restore) :is(.markdown-rendered, .markdown-preview-view) h2 .collapse-indicator.collapse-icon svg {
-    transform: translateX(0px);
-    background-color: currentColor;
-    -webkit-mask-image: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8"?><svg id="svg0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><defs><style>.cls-1{fill:none;}</style></defs><rect class="cls-1" width="10" height="10"/><path d="M0,1H1.11v3.43H3.33V1h1.11V9h-1.11v-3.43H1.11v3.43H0V1ZM10,9h-3.33c-.29,0-.58-.12-.79-.33-.21-.21-.33-.51-.33-.81s.11-.57,.3-.78l2.71-2.99c.21-.21,.33-.49,.33-.81s-.12-.59-.33-.81c-.21-.21-.49-.33-.79-.33s-.58,.12-.79,.33c-.21,.21-.33,.51-.33,.81h-1.11c0-.61,.23-1.19,.65-1.62,.42-.43,.98-.67,1.57-.67s1.15,.24,1.57,.67c.42,.43,.65,1.01,.65,1.62s-.25,1.2-.65,1.62l-2.68,2.95h3.33v1.14Z"/></svg>')
-}
-
-body:not(.collapse-icon-restore) .is-live-preview .HyperMD-header-2 .is-collapsed .collapse-indicator.collapse-icon svg,
-body:not(.collapse-icon-restore) :is(.markdown-rendered, .markdown-preview-view) .is-collapsed h2 .collapse-indicator.collapse-icon svg {
-    background-color: var(--h2-accent-color);
+.is-live-preview .HyperMD-header-2 .is-collapsed .collapse-indicator.collapse-icon svg,
+:is(.markdown-rendered, .markdown-preview-view) .is-collapsed h2 .collapse-indicator.collapse-icon svg {
     color: var(--h2-accent-color);
 }
 
+/* h3 */
 h3,
 .markdown-rendered h3,
 .HyperMD-header-3,
 .inline-title[data-level='3'],
 .HyperMD-list-line .cm-header-3 {
     text-transform: var(--h3-text-transform);
+    --heading-indicator-color: var(--h3-accent-color);
 }
 
 .h3-color-designated {
     --h3-color: var(--h3-accent-color) !important;
 }
 
-body:not(.heading-indicator-off) .is-live-preview .HyperMD-header-3::before {
-    margin-right: 6px;
-    content: " ";
-    display: inline-block;
-    width: 3px;
-    height: calc(1.3em - 8px);
-    border-radius: var(--radius-m);
-    background-color: var(--h3-accent-color);
-    transform: translateY(4px);
-}
-
+body:not(.heading-indicator-off) .is-live-preview .HyperMD-header-3::before,
 body:not(.heading-indicator-off) .markdown-rendered>h3::before,
 body:not(.heading-indicator-off) .markdown-preview-sizer>div>h3::before {
-    margin-right: 6px;
-    content: " ";
-    display: inline-block;
-    width: 3px;
-    height: calc(1.3em - 8px);
-    border-radius: var(--radius-m);
-    background-color: var(--h3-accent-color);
-    position: absolute;
-    top: 4px;
-    left: 0px;
+    content: "H3";
 }
 
 body.h3-divider-on :is(.markdown-preview-sizer>div>h3, .markdown-rendered>h3, .HyperMD-header-3>.cm-header-3)::after {
@@ -7242,16 +7255,7 @@ body.h3-divider-on :is(.markdown-preview-sizer>div>h3, .markdown-rendered>h3, .H
 
 @media print {
     body:not(.heading-indicator-off) h3::before {
-        margin-right: 6px;
-        content: " ";
-        display: inline-block;
-        width: 3px;
-        height: calc(1.2em - 8px);
-        border-radius: var(--radius-m);
-        background-color: var(--h3-accent-color);
-        position: absolute;
-        top: 4px;
-        left: 0px;
+        content: "H3";
     }
 
     body.h3-divider-on h3::after {
@@ -7266,56 +7270,30 @@ body.h3-divider-on :is(.markdown-preview-sizer>div>h3, .markdown-rendered>h3, .H
     }
 }
 
-body:not(.collapse-icon-restore) .is-live-preview .HyperMD-header-3 .collapse-indicator.collapse-icon svg,
-body:not(.collapse-icon-restore) :is(.markdown-rendered, .markdown-preview-view) h3 .collapse-indicator.collapse-icon svg {
-    transform: translateX(0px);
-    background-color: currentColor;
-    -webkit-mask-image: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8"?><svg id="svg0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><defs><style>.cls-1{fill:none;}</style></defs><rect class="cls-1" width="10" height="10"/><path d="M0,1H1.11v3.43H3.33V1h1.11V9h-1.11v-3.43H1.11v3.43H0V1Zm6.67,0h2.22c.29,0,.58,.12,.79,.33,.21,.21,.33,.51,.33,.81V7.86c0,.3-.12,.59-.33,.81-.21,.21-.49,.33-.79,.33h-2.22c-.29,0-.58-.12-.79-.33-.21-.21-.33-.51-.33-.81v-.57h1.11v.57h2.22v-2.29h-2.22v-1.14h2.22V2.14h-2.22v.57h-1.11v-.57c0-.3,.12-.59,.33-.81,.21-.21,.49-.33,.79-.33Z"/></svg>')
-}
-
-body:not(.collapse-icon-restore) .is-live-preview .HyperMD-header-3 .is-collapsed .collapse-indicator.collapse-icon svg,
-body:not(.collapse-icon-restore) :is(.markdown-rendered, .markdown-preview-view) .is-collapsed h3 .collapse-indicator.collapse-icon svg {
-    background-color: var(--h3-accent-color);
+.is-live-preview .HyperMD-header-3 .is-collapsed .collapse-indicator.collapse-icon svg,
+:is(.markdown-rendered, .markdown-preview-view) .is-collapsed h3 .collapse-indicator.collapse-icon svg {
     color: var(--h3-accent-color);
 }
 
+/* h4 */
 h4,
 .markdown-rendered h4,
 .HyperMD-header-4,
 .inline-title[data-level='4'],
 .HyperMD-list-line .cm-header-4 {
     text-transform: var(--h4-text-transform);
+    --heading-indicator-color: var(--h4-accent-color);
 }
 
 .h4-color-designated {
     --h4-color: var(--h4-accent-color) !important;
 }
 
-body:not(.heading-indicator-off) .is-live-preview .HyperMD-header-4::before {
-    margin-right: 6px;
-    content: " ";
-    display: inline-block;
-    width: 3px;
-    height: calc(1.4em - 8px);
-    border-radius: var(--radius-m);
-    background-color: var(--h4-accent-color);
-    transform: translateY(4px);
-}
-
+body:not(.heading-indicator-off) .is-live-preview .HyperMD-header-4::before,
 body:not(.heading-indicator-off) .markdown-rendered>h4::before,
 body:not(.heading-indicator-off) .markdown-preview-sizer>div>h4::before {
-    margin-right: 6px;
-    content: " ";
-    display: inline-block;
-    width: 3px;
-    height: calc(1.4em - 8px);
-    border-radius: var(--radius-m);
-    background-color: var(--h4-accent-color);
-    position: absolute;
-    top: 4px;
-    left: 0px;
+    content: "H4";
 }
-
 
 body.h4-divider-on :is(.markdown-rendered>h4, .markdown-preview-sizer>div>h4, .HyperMD-header-4>.cm-header-4)::after {
     content: "";
@@ -7330,16 +7308,7 @@ body.h4-divider-on :is(.markdown-rendered>h4, .markdown-preview-sizer>div>h4, .H
 
 @media print {
     body:not(.heading-indicator-off) h4::before {
-        margin-right: 6px;
-        content: " ";
-        display: inline-block;
-        width: 3px;
-        height: calc(1.2em - 8px);
-        border-radius: var(--radius-m);
-        background-color: var(--h4-accent-color);
-        position: absolute;
-        top: 4px;
-        left: 0px;
+        content: "H4";
     }
 
     body.h4-divider-on h4::after {
@@ -7354,56 +7323,30 @@ body.h4-divider-on :is(.markdown-rendered>h4, .markdown-preview-sizer>div>h4, .H
     }
 }
 
-body:not(.collapse-icon-restore) .is-live-preview .HyperMD-header-4 .collapse-indicator.collapse-icon svg,
-body:not(.collapse-icon-restore) :is(.markdown-rendered, .markdown-preview-view) h4 .collapse-indicator.collapse-icon svg {
-    transform: translateX(0px);
-    background-color: currentColor;
-    -webkit-mask-image: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8"?><svg id="svg0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><defs><style>.cls-1{fill:none;}</style></defs><rect class="cls-1" width="10" height="10"/><path d="M0,1H1.11v3.43H3.33V1h1.11V9h-1.11v-3.43H1.11v3.43H0V1ZM8.33,9v-2.86h-2.78v-1.14L8.33,1h1.11V5h.56v1.14h-.56v2.86h-1.11Zm0-4V2.95l-1.42,2.05h1.42Z"/></svg>')
-}
-
-body:not(.collapse-icon-restore) .is-live-preview .HyperMD-header-4 .is-collapsed .collapse-indicator.collapse-icon svg,
-body:not(.collapse-icon-restore) :is(.markdown-rendered, .markdown-preview-view) .is-collapsed h4 .collapse-indicator.collapse-icon svg {
-    background-color: var(--h4-accent-color);
+.is-live-preview .HyperMD-header-4 .is-collapsed .collapse-indicator.collapse-icon svg,
+:is(.markdown-rendered, .markdown-preview-view) .is-collapsed h4 .collapse-indicator.collapse-icon svg {
     color: var(--h4-accent-color);
 }
 
+/* h5 */
 h5,
 .markdown-rendered h5,
 .HyperMD-header-5,
 .inline-title[data-level='5'],
 .HyperMD-list-line .cm-header-5 {
     text-transform: var(--h5-text-transform);
+    --heading-indicator-color: var(--h5-accent-color);
 }
 
 .h5-color-designated {
     --h5-color: var(--h5-accent-color) !important;
 }
 
-body:not(.heading-indicator-off) .is-live-preview .HyperMD-header-5::before {
-    margin-right: 6px;
-    content: " ";
-    display: inline-block;
-    width: 3px;
-    height: calc(1.5em - 8px);
-    border-radius: var(--radius-m);
-    background-color: var(--h5-accent-color);
-    transform: translateY(4px);
-}
-
+body:not(.heading-indicator-off) .is-live-preview .HyperMD-header-5::before,
 body:not(.heading-indicator-off) .markdown-rendered>h5::before,
 body:not(.heading-indicator-off) .markdown-preview-sizer>div>h5::before {
-    margin-right: 6px;
-    content: " ";
-    display: inline-block;
-    width: 3px;
-    height: calc(1.5em - 8px);
-    border-radius: var(--radius-m);
-    background-color: var(--h5-accent-color);
-    position: absolute;
-    top: 4px;
-    left: 0px;
+    content: "H5";
 }
-
 
 body.h5-divider-on :is(.markdown-rendered>h5, .markdown-preview-sizer>div>h5, .HyperMD-header-5>.cm-header-5)::after {
     content: "";
@@ -7418,16 +7361,7 @@ body.h5-divider-on :is(.markdown-rendered>h5, .markdown-preview-sizer>div>h5, .H
 
 @media print {
     body:not(.heading-indicator-off) h5::before {
-        margin-right: 6px;
-        content: " ";
-        display: inline-block;
-        width: 3px;
-        height: calc(1.2em - 8px);
-        border-radius: var(--radius-m);
-        background-color: var(--h5-accent-color);
-        position: absolute;
-        top: 4px;
-        left: 0px;
+        content: "H5";
     }
 
     body.h5-divider-on h5::after {
@@ -7442,56 +7376,30 @@ body.h5-divider-on :is(.markdown-rendered>h5, .markdown-preview-sizer>div>h5, .H
     }
 }
 
-body:not(.collapse-icon-restore) .is-live-preview .HyperMD-header-5 .collapse-indicator.collapse-icon svg,
-body:not(.collapse-icon-restore) :is(.markdown-rendered, .markdown-preview-view) h5 .collapse-indicator.collapse-icon svg {
-    transform: translateX(0px);
-    background-color: currentColor;
-    -webkit-mask-image: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8"?><svg id="svg0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><defs><style>.cls-1{fill:none;}</style></defs><rect class="cls-1" width="10" height="10"/><path d="M0,1H1.11v3.43H3.33V1h1.11V9h-1.11v-3.43H1.11v3.43H0V1Zm6.67,0h2.78v1.14h-2.78v2.29h1.11c.59,0,1.15,.24,1.57,.67,.42,.43,.65,1.01,.65,1.62s-.23,1.19-.65,1.62c-.42,.43-.98,.67-1.57,.67h-1.11c-.29,0-.58-.12-.79-.33-.21-.21-.33-.51-.33-.81v-.57h1.11v.57h1.11c.29,0,.58-.12,.79-.33,.21-.21,.33-.51,.33-.81s-.12-.59-.33-.81c-.21-.21-.49-.33-.79-.33h-1.11c-.29,0-.58-.12-.79-.33-.21-.21-.33-.51-.33-.81V2.14c0-.3,.12-.59,.33-.81,.21-.21,.49-.33,.79-.33Z"/></svg>')
-}
-
-body:not(.collapse-icon-restore) .is-live-preview .HyperMD-header-5 .is-collapsed .collapse-indicator.collapse-icon svg,
-body:not(.collapse-icon-restore) :is(.markdown-rendered, .markdown-preview-view) .is-collapsed h5 .collapse-indicator.collapse-icon svg {
-    background-color: var(--h5-accent-color);
+.is-live-preview .HyperMD-header-5 .is-collapsed .collapse-indicator.collapse-icon svg,
+:is(.markdown-rendered, .markdown-preview-view) .is-collapsed h5 .collapse-indicator.collapse-icon svg {
     color: var(--h5-accent-color);
 }
 
+/* h6 */
 h6,
 .markdown-rendered h6,
 .HyperMD-header-6,
 .inline-title[data-level='6'],
 .HyperMD-list-line .cm-header-6 {
     text-transform: var(--h6-text-transform);
+    --heading-indicator-color: var(--h6-accent-color);
 }
 
 .h6-color-designated {
     --h6-color: var(--h6-accent-color) !important;
 }
 
-body:not(.heading-indicator-off) .is-live-preview .HyperMD-header-6::before {
-    margin-right: 6px;
-    content: " ";
-    display: inline-block;
-    width: 3px;
-    height: calc(1.5em - 8px);
-    border-radius: var(--radius-m);
-    background-color: var(--h6-accent-color);
-    transform: translateY(4px);
-}
-
+body:not(.heading-indicator-off) .is-live-preview .HyperMD-header-6::before,
 body:not(.heading-indicator-off) .markdown-rendered>h6::before,
 body:not(.heading-indicator-off) .markdown-preview-sizer>div>h6::before {
-    margin-right: 6px;
-    content: " ";
-    display: inline-block;
-    width: 3px;
-    height: calc(1.5em - 8px);
-    border-radius: var(--radius-m);
-    background-color: var(--h6-accent-color);
-    position: absolute;
-    top: 4px;
-    left: 0px;
+    content: "H6";
 }
-
 
 body.h6-divider-on :is(.markdown-rendered>h6, .markdown-preview-sizer>div>h6, .HyperMD-header-6>.cm-header-6)::after {
     content: "";
@@ -7506,16 +7414,7 @@ body.h6-divider-on :is(.markdown-rendered>h6, .markdown-preview-sizer>div>h6, .H
 
 @media print {
     body:not(.heading-indicator-off) h6::before {
-        margin-right: 6px;
-        content: " ";
-        display: inline-block;
-        width: 3px;
-        height: calc(1.2em - 8px);
-        border-radius: var(--radius-m);
-        background-color: var(--h6-accent-color);
-        position: absolute;
-        top: 4px;
-        left: 0px;
+        content: "H6";
     }
 
     body.h6-divider-on h6::after {
@@ -7530,16 +7429,8 @@ body.h6-divider-on :is(.markdown-rendered>h6, .markdown-preview-sizer>div>h6, .H
     }
 }
 
-body:not(.collapse-icon-restore) .is-live-preview .HyperMD-header-6 .collapse-indicator.collapse-icon svg,
-body:not(.collapse-icon-restore) :is(.markdown-rendered, .markdown-preview-view) h6 .collapse-indicator.collapse-icon svg {
-    transform: translateX(0px);
-    background-color: currentColor;
-    -webkit-mask-image: url('data:image/svg+xml;utf8,<?xml version="1.0" encoding="UTF-8"?><svg id="svg0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 10 10"><defs><style>.cls-1{fill:none;}</style></defs><rect class="cls-1" width="10" height="10"/><path d="M0,1H1.11v3.43H3.33V1h1.11V9h-1.11v-3.43H1.11v3.43H0V1Zm6.67,0h2.22c.29,0,.58,.12,.79,.33,.21,.21,.33,.51,.33,.81v.57h-1.11v-.57h-2.22v2.29h2.22c.29,0,.58,.12,.79,.33,.21,.21,.33,.51,.33,.81v2.29c0,.3-.12,.59-.33,.81-.21,.21-.49,.33-.79,.33h-2.22c-.29,0-.58-.12-.79-.33-.21-.21-.33-.51-.33-.81V2.14c0-.3,.12-.59,.33-.81,.21-.21,.49-.33,.79-.33Zm0,4.57v2.29h2.22v-2.29h-2.22Z"/></svg>')
-}
-
-body:not(.collapse-icon-restore) .is-live-preview .HyperMD-header-6 .is-collapsed .collapse-indicator.collapse-icon svg,
-body:not(.collapse-icon-restore) :is(.markdown-rendered, .markdown-preview-view) .is-collapsed h6 .collapse-indicator.collapse-icon svg {
-    background-color: var(--h6-accent-color);
+.is-live-preview .HyperMD-header-6 .is-collapsed .collapse-indicator.collapse-icon svg,
+:is(.markdown-rendered, .markdown-preview-view) .is-collapsed h6 .collapse-indicator.collapse-icon svg {
     color: var(--h6-accent-color);
 }
 
