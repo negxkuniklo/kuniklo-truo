@@ -1,11 +1,11 @@
 /* @settings
 
-name: RabbitHole
+name: Kuniklo-Truo
 id: Info
 settings:
     - 
         id: Extras-info
-        description: "Dark-mode-only theme derived from [Border](https://github.com/Akifyss/obsidian-border).<br><br>Report issues on [GitHub Issues](https://github.com/Negxkuniklo/rabbithole/issues) · View changes in [Commit History](https://github.com/Negxkuniklo/rabbithole/commits/main)"
+        description: "Dark-mode-only theme derived from [Border](https://github.com/Akifyss/obsidian-border).<br><br>Report issues on [GitHub Issues](https://github.com/Negxkuniklo/kuniklo-truo/issues) · View changes in [Commit History](https://github.com/Negxkuniklo/kuniklo-truo/commits/main)"
         type: info-text
         markdown: true
 */
@@ -3673,7 +3673,7 @@ body:not(.is-translucent) .titlebar-text {
     background-color: var(--on-border-dark);
 }
 
-/* RabbitHole: moon phases for window controls (crescent=minimize, full=maximize, half=restore, new moon=close) */
+/* Kuniklo-Truo: moon phases for window controls (crescent=minimize, full=maximize, half=restore, new moon=close) */
 .titlebar-button-container.mod-right .titlebar-button.mod-close::after {
     -webkit-mask-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' viewBox='0 0 16 16'%3e%3ccircle cx='8' cy='8' r='4.4' stroke='black' stroke-width='1.4'/%3e%3c/svg%3e");
 }
@@ -3730,7 +3730,7 @@ body {
     min-height: 16px;
 }
 
-/* RabbitHole: rabbit & carrot accent on status bar */
+/* Kuniklo-Truo: rabbit & carrot accent on status bar */
 body:not(.is-mobile) .status-bar::before {
     content: "";
     display: inline-block;
@@ -3961,7 +3961,7 @@ body:not(.is-mobile).theme-dark .workspace-tabs:not(.mod-stacked) .workspace-tab
     background: var(--background-modifier-hover);
 }
 
-/* RabbitHole: carrot silhouette for tab close button */
+/* Kuniklo-Truo: carrot silhouette for tab close button */
 .workspace-tab-header-inner-close-button svg.svg-icon > * {
     display: none;
 }
@@ -4671,7 +4671,7 @@ body.is-mobile:not(.new-tab-text-btn-restore) .workspace-leaf-content[data-type=
     border: var(--raised-mask-border-width) solid transparent;
 }
 
-/*new tab image (RabbitHole)*/
+/*new tab image (Kuniklo-Truo)*/
 .workspace-leaf-content[data-type="empty"] .empty-state::before {
     content: "";
     width: 100%;
