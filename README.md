@@ -10,6 +10,10 @@ A dark-mode-only theme for [Obsidian](https://obsidian.md/), derived from [Borde
   - Persistent, subtle `H1`–`H6` badges with colour-coded left accents in both Live Preview and Reading View.
   - Expanded fold-toggle hit area covering both the fold arrow and the `H1`–`H6` badge for effortless collapsing and expanding.
 - **Readable inline code**: Green inline code colour for quick visual separation from surrounding prose.
+- **Rabbit & moon motifs**:
+  - Moon-phase window controls (crescent for minimise, full moon for maximise, half moon for restore, new moon for close) with a soft lunar glow on hover.
+  - Carrot silhouette tab close buttons with an orange hover accent.
+  - Minimalist rabbit silhouette on the new-tab screen and a small rabbit-and-carrot accent on the status bar.
 - **Style Settings support**: Compatible with the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) plugin.
 
 ## Recommended companion plugins
