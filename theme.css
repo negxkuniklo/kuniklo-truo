@@ -8394,7 +8394,7 @@ kbd {
 
 /*inline code*/
 body {
-    --inline-code-normal: var(--color-pink);
+    --inline-code-normal: var(--color-green);
     --inline-code-background-light: var(--background-alt-light);
     --inline-code-background-dark: var(--background-alt-dark);
 }
