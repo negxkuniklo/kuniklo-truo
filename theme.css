@@ -1,12 +1,11 @@
 /* @settings
 
-name: Theme Info
+name: RabbitHole
 id: Info
 settings:
     - 
         id: Extras-info
-        description: "🎨 Appearance presets: [get presets here](https://github.com/Akifyss/obsidian-border/blob/main/presets.md), click on “Import” in the top right corner and restart obsidian. <br> <br> 📭 If you have problems, please submit [issues](https://github.com/Akifyss/obsidian-border/issues) or [discuss](https://github.com/Akifyss/obsidian-border/discussions) on Github<br> <br> 🔼 View recent updates: [Github Commit History](https://github.com/Akifyss/obsidian-border/commits/main)"
-        description.zh: "🎨 外观预设：[在此获取预设](https://github.com/Akifyss/obsidian-border/blob/main/presets.md)，点击右上角“Import”导入预设，重启obsidian来生效. <br> <br> 📭 如果遇到问题，可以在Github上 [提交issues](https://github.com/Akifyss/obsidian-border/issues) 或[讨论](https://github.com/Akifyss/obsidian-border/discussions)<br> <br> 🔼 查看最近更新：[Github Commit History](https://github.com/Akifyss/obsidian-border/commits/main)"
+        description: "Dark-mode-only theme derived from [Border](https://github.com/Akifyss/obsidian-border).<br><br>Report issues on [GitHub Issues](https://github.com/Negxkuniklo/rabbithole/issues) · View changes in [Commit History](https://github.com/Negxkuniklo/rabbithole/commits/main)"
         type: info-text
         markdown: true
 */
@@ -322,12 +321,6 @@ settings:
 name: Appearance (dark mode)
 id: Appearance-dark
 settings:
-    - 
-        id: Presets-info-dark
-        description: "[Presets (dark)](https://github.com/Akifyss/obsidian-border/blob/main/presets.md#dark-mode) | Before importing, it is recommended to reset this entry to default / Remove preset↗️"
-        description.zh: "[预设（暗色）](https://github.com/Akifyss/obsidian-border/blob/main/presets.md#dark-mode) | 导入前，推荐先将此条目重设为默认 / 移除预设↗️ "
-        type: info-text
-        markdown: true
     - 
         id: card-layout-open-dark
         title: Enable card layout(dark mode)
