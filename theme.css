@@ -19,105 +19,86 @@ settings:
     - 
         id: autohide
         title: Auto hide
-        title.zh: 自动隐藏
         type: heading
         collapsed: ture
         level: 3
     - 
         id: tab-autohide
         title: Auto hide tab bar
-        title.zh: 自动隐藏 tab栏
         description: Mac users can adjust the position of the traffic light using the 'Electron Window Tweaker' plugin
-        description.zh: Mac 用户可以使用 “Electron Window Tweaker” 插件来调整左上角红绿灯的位置
         type: class-toggle
     - 
         id: status-bar-autohide
         title: Auto hide bottom status bar
-        title.zh: 自动隐藏 底部状态栏
         type: class-toggle
     - 
         id: Ribbon-autohide
         title: Auto hide left ribbon menu
-        title.zh: 自动隐藏 左侧功能区菜单
         type: class-toggle
     - 
         id: nav-header-autohide
         title: Auto hide header icons in sidepane
-        title.zh: 自动隐藏 侧边面板中的头部按钮
         type: class-toggle
     - 
         id: tab-title-bar-autohide
         title: Auto hide tab title bar
-        title.zh: 自动隐藏 标签页标题栏
         type: class-toggle
     - 
         id: vault-profile-autohide
         title: Auto hide vault profile
-        title.zh: 自动隐藏 vault 配置栏
         type: class-toggle
     - 
         id: file-explorer
         title: File explorer
-        title.zh: 文件列表
         type: heading
         collapsed: true
         level: 3
     - 
         id: CTA-BTN-enable
         title: Enable bigger "New note" button
-        title.zh: 启用 更大的“New Note”按钮
         type: class-toggle
     - 
         id: file-names-untrim
         title: Untrim file names
-        title.zh: 不修剪文件名
         type: class-toggle
     - 
         id: folder-font-bold
         title: Bold folder font
-        title.zh: 加粗文件夹字体
         type: class-toggle
     - 
         id: file-explorer-icon
         title: icon
-        title.zh: 图标
         type: heading
         collapsed: false
         level: 4
     - 
         id: file-icon-remove
         title: Remove custom icon
-        title.zh: 移除 自定义图标
         type: class-toggle
     - 
         id: colorful-folder
         title: Enable colorful folder icon
-        title.zh: 启用 多彩文件夹图标
         type: class-toggle
     - 
         id: outline-panel
         title: Outline Panel
-        title.zh: 大纲面板
         type: heading
         collapsed: true
         level: 3
     - 
         id: outline-enhanced
         title: Enable enhanced outline style
-        title.zh: 启用 增强的大纲样式
         description: from https://github.com/subframe7536/obsidian-theme-maple, author:@subframe7536
         type: class-toggle
     - 
         id: New-tab
         title: New tab
-        title.zh: 新标签页
         type: heading
         collapsed: true
         level: 3
     - 
         id: new-tab-btn-select
         title: New tab buttons
-        title.zh: 新标签页 按钮
         type: class-select
         allowEmpty: false
         default: new-tab-btn-default
@@ -129,31 +110,25 @@ settings:
     - 
         id: new-tab-image-select
         title: New tab image
-        title.zh: 新标签页 图像
         type: class-select
         allowEmpty: false
         default: new-tab-image-default
         options:
             -   label: none
                 value: new-tab-image-none
-            -   label: obsidian logo
+            -   label: default (rabbit)
                 value: new-tab-image-default
-            -   label: old default
-                value: new-tab-image-old
             -   label: customize image
                 value: new-tab-image-customize
     - 
         id: new-tab-image
         title: customize new tab image
-        title.zh: 自定义新标签页图像
         type: variable-text
         description: Enter the url of the image into quotes
-        description.zh: 向引号内输入图像的url
         default: url(" ")
     - 
         id: Graph-view
         title: Graph view
-        title.zh: 关系图谱
         type: heading
         collapsed: true
         level: 3
@@ -216,24 +191,20 @@ settings:
     - 
         id: Canvas
         title: Canvas
-        title.zh: 白板
         type: heading
         collapsed: true
         level: 3
     - 
         id: immersive-canvas
         title: immersive canvas
-        title.zh: 沉浸式白板
         type: class-toggle
     - 
         id: media-embed-card-border-off
         title: Remove border effect of media card.
-        title.zh: 移除媒体卡片的边框效果
         type: class-toggle
     - 
 		id: canvas-background
 		title: Customize canvas background color
-        title.zh: 自定义 canvas 背景色
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -242,23 +213,18 @@ settings:
     - 
 		id: canvas-card-border-width
 		title: canvas card border width
-        title.zh: canvas 卡片边框大小
         type: variable-text
         description: Input any CSS border-width value
-        description.zh: 输入任意 CSS border-width 值
         default: 2px
     - 
 		id: canvas-card-border-style
 		title: canvas card border style
-        title.zh: canvas 卡片边框风格
         type: variable-text
         description: Input any CSS border-style value
-        description.zh: 输入任意 CSS border-style 值
         default: solid
     - 
         id: canvas-card-menu
         title: canvas card menu position
-        title.zh: canvas 卡片菜单位置
         type: class-select
         allowEmpty: false
         default: canvas-card-menu-center
@@ -272,19 +238,16 @@ settings:
     - 
         id: animation
         title: Animation
-        title.zh: 动效
         type: heading
         collapsed: true
         level: 3
     - 
         id: extra-anim-remove
         title: Remove additional added animation
-        title.zh: 移除 额外增加的动效
         type: class-toggle
     - 
         id: anim-speed
         title: Animation speed
-        title.zh: 动效速度
         type: variable-number-slider
         default: 1
         min: 0.5
@@ -293,24 +256,20 @@ settings:
     - 
         id: Miscellaneous
         title: Miscellaneous
-        title.zh: 杂项
         type: heading
         collapsed: true
         level: 3
     - 
         id: setting-item-title-icon-remove
         title: Remove setting item title icon
-        title.zh: 移除 设置项标题图标
         type: class-toggle
     - 
         id: scrollbar-hide
         title: Hide scrollbar
-        title.zh: 隐藏 滚动条
         type: class-toggle
     - 
         id: restored-scrollbars
         title: Restore scrollbar style
-        title.zh: 还原 滚动条的样式
         type: class-toggle
 
 */
@@ -324,12 +283,10 @@ settings:
     - 
         id: card-layout-open-dark
         title: Enable card layout(dark mode)
-        title.zh: 启用 卡片式布局（暗色模式）
         type: class-toggle
     - 
         id: theme-dark-style-select
         title: Base style (dark mode)
-        title.zh: 基础风格（暗色模式）
         type: class-select
         allowEmpty: false
         default: theme-dark-background-default
@@ -345,23 +302,19 @@ settings:
     - 
         id: Color-dark
         title: Color
-        title.zh: 色彩
         type: heading
         collapsed: true
         level: 3
     - 
         id: Accent-color-dark
         title: Accent color
-        title.zh: 主题色
         type: heading
         collapsed: true
         level: 4
     - 
         id: accent-dark
         title: Accent color(dark mode)
-        title.zh: 主题色（暗色模式）
         description: Set accent color for the light and dark modes separately
-        description.zh: 分开来设置亮色模式与暗色模式的强调色
         type: variable-color
         format: hsl-split
         opacity: false
@@ -369,19 +322,16 @@ settings:
     - 
         id: accent-color-override-dark
         title: Override accent color setting in "Settings-Appearance" menu(dark mode)
-        title.zh: 覆写 "设置-外观 "菜单中的强调色设置（暗色模式）
         type: class-toggle
     - 
         id: accent-advanced-dark
         title: Advanced
-        title.zh: 高级
         type: heading
         collapsed: true
         level: 5
     - 
 		id: color-accent-hsl-dark
 		title: color-accent-hsl
-        title.zh: color-accent-hsl
         type: variable-color
 		format: hsl-values
         opacity: false
@@ -389,7 +339,6 @@ settings:
     - 
 		id: color-accent-dark
 		title: color-accent
-        title.zh: color-accent
         type: variable-color
 		format: hsl
         opacity: false
@@ -397,7 +346,6 @@ settings:
     - 
 		id: color-accent-1-dark
 		title: color-accent-1
-        title.zh: color-accent-1
         type: variable-color
 		format: hsl
         opacity: false
@@ -405,7 +353,6 @@ settings:
     - 
 		id: color-accent-2-dark
 		title: color-accent-2
-        title.zh: color-accent-2
         type: variable-color
 		format: hsl
         opacity: false
@@ -413,7 +360,6 @@ settings:
     - 
 		id: color-accent-3-dark
 		title: color-accent-3
-        title.zh: color-accent-3
         type: variable-color
 		format: hsl
         opacity: false
@@ -421,7 +367,6 @@ settings:
     - 
         id: Extended-colors-dark
         title: Extended colors
-        title.zh: 拓展色
         type: heading
         collapsed: true
         level: 4
@@ -484,21 +429,18 @@ settings:
     - 
         id: Background-dark
         title: Background
-        title.zh: 背景
         type: heading
         collapsed: true
         level: 3
     - 
         id: mod-left-split-background-header-dark
         title: Left sidepane background
-        title.zh: 左侧面板背景
         type: heading
         collapsed: ture
         level: 4
     - 
         id: mod-left-split-background-select-dark
         title: Left sidepane background(dark mode)
-        title.zh: 左侧面板背景（暗色模式）
         type: class-select
         allowEmpty: false
         default: mod-left-split-background-primary-dark
@@ -516,7 +458,6 @@ settings:
     - 
 		id: background-mod-left-split-dark
 		title: Customize left sidepane background color (dark mode)
-        title.zh: 自定义 左侧面板 背景色（暗色模式）
 		type: variable-color
         opacity: ture
         format: hex
@@ -528,38 +469,30 @@ settings:
     - 
         id: background-mod-left-CSS-dark
         title: Left sidepane background (dark mode)
-        title.zh: 左侧面板background（暗色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: background-mod-left-CSS-blend-mode-dark
         title: Left sidepane background-blend-mode (dark mode)
-        title.zh: 左侧面板background-blend-mode（暗色模式）
         description: Input any CSS background-blend-mode value
-        description.zh: 输入任意 CSS background-blend-mode 值
         type: variable-text
         default: normal
     - 
         id: background-mod-left-CSS-backdrop-filter-dark
         title: Left sidepane backdrop-filter (dark mode)
-        title.zh: 左侧面板backdrop-filter（暗色模式）
         description: Input any CSS backdrop-filter value
-        description.zh: 输入任意 CSS backdrop-filter 值
         type: variable-text
         default: blur(32px)
     - 
         id: mod-right-split-background-header-dark
         title: Right sidepane background
-        title.zh: 右侧面板背景
         type: heading
         collapsed: ture
         level: 4
     - 
         id: mod-right-split-background-select-dark
         title: Right sidepane background(dark mode)
-        title.zh: 右侧面板背景（暗色模式）
         type: class-select
         allowEmpty: false
         default: mod-right-split-background-primary-dark
@@ -577,7 +510,6 @@ settings:
     - 
 		id: background-mod-right-split-dark
 		title: Customize right sidepane background color(dark mode)
-        title.zh: 自定义 右侧面板 背景色（暗色模式）
 		type: variable-color
         opacity: ture
         format: hex
@@ -589,38 +521,30 @@ settings:
     - 
         id: background-mod-right-CSS-dark
         title: Right sidepane background (dark mode)
-        title.zh: 右侧面板background（暗色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: background-mod-right-CSS-blend-mode-dark
         title: Right sidepane background-blend-mode (dark mode)
-        title.zh: 右侧面板background-blend-mode（暗色模式）
         description: Input any CSS background-blend-mode value
-        description.zh: 输入任意 CSS background-blend-mode 值
         type: variable-text
         default: normal
     - 
         id: background-mod-right-CSS-backdrop-filter-dark
         title: Right sidepane backdrop-filter (dark mode)
-        title.zh: 右侧面板backdrop-filter（暗色模式）
         description: Input any CSS backdrop-filter value
-        description.zh: 输入任意 CSS backdrop-filter 值
         type: variable-text
         default: blur(32px)
     - 
         id: mod-root-split-background-header-dark
         title: Middle pane background
-        title.zh: 中间面板背景
         type: heading
         collapsed: ture
         level: 4
     - 
         id: mod-root-split-background-select-dark
         title: Middle pane background (dark mode)
-        title.zh: 中间面板背景（暗色模式）
         type: class-select
         allowEmpty: false
         default: mod-root-split-background-primary-dark
@@ -638,7 +562,6 @@ settings:
     - 
 		id: background-mod-root-split-dark
 		title: Customize Middle pane background color (dark mode)
-        title.zh: 自定义 中间面板 背景色（暗色模式）
 		type: variable-color
         opacity: ture
         format: hex
@@ -650,38 +573,30 @@ settings:
     - 
         id: background-mod-root-CSS-dark
         title: Middle pane background (dark mode)
-        title.zh: 中间面板background（暗色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: background-mod-root-CSS-blend-mode-dark
         title: Middle pane background-blend-mode (dark mode)
-        title.zh: 中间面板background-blend-mode（暗色模式）
         description: Input any CSS background-blend-mode value
-        description.zh: 输入任意 CSS background-blend-mode 值
         type: variable-text
         default: normal
     - 
         id: background-mod-root-CSS-backdrop-filter-dark
         title: Middle pane backdrop-filter (dark mode)
-        title.zh: 中间面板backdrop-filter（暗色模式）
         description: Input any CSS backdrop-filter value
-        description.zh: 输入任意 CSS backdrop-filter 值
         type: variable-text
         default: blur(32px)
     - 
         id: underlying-background-header-dark
         title: Underlying background
-        title.zh: 底层背景
         type: heading
         collapsed: ture
         level: 4
     - 
         id: background-underlying-select-dark
         title: underlying background(dark mode)
-        title.zh: 底层背景（暗色模式）
         type: class-select
         allowEmpty: false
         default: background-underlying-default-dark
@@ -699,7 +614,6 @@ settings:
     - 
 		id: background-underlying-dark
 		title: Customize underlying background color(dark mode)
-        title.zh: 自定义 底层背景色（暗色模式）
 		type: variable-color
         opacity: ture
         format: hex
@@ -711,34 +625,26 @@ settings:
     - 
         id: background-underlying-CSS-dark
         title: underlying background (dark mode)
-        title.zh: 底层background（暗色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: background-underlying-CSS-blend-mode-dark
         title: underlying background-blend-mode (dark mode)
-        title.zh: 底层background-blend-mode（暗色模式）
         description: Input any CSS background-blend-mode value
-        description.zh: 输入任意 CSS background-blend-mode 值
         type: variable-text
         default: soft-light, luminosity, hue, luminosity, hard-light
     - 
         id: underlying-foreground-header-dark
         title: Underlying foreground
-        title.zh: 底层前景
         description: Adjust foreground to fit the background
-        description.zh: 调整前景以适应背景
         type: heading
         collapsed: ture
         level: 5
     - 
 		id: on-border-dark
         title: underlying foreground color(dark mode)
-        title.zh: 底层前景色（暗色模式）
         description: Color of elements (text&icon) displayed on underlying background, including top tab bar, ribbon menu, and status bar
-        description.zh: 显示在底层背景上的元素(text&icon)颜色，包括顶部标签栏、功能区菜单和状态栏
 		type: variable-color
         opacity: ture
         format: hex
@@ -750,22 +656,18 @@ settings:
     - 
         id: mix-blend-mode-on-border-dark
         title: mix blend mode of underlying foreground(dark mode)
-        title.zh: 底层前景的混合模式（暗色模式）
         description: Input any CSS mix-blend-mode value
-        description.zh: 输入任意 CSS mix-blend-mode 值
         type: variable-text
         default: screen
     - 
         id: Global-background-header-dark
         title: Global background
-        title.zh: 全局背景
         type: heading
         collapsed: ture
         level: 4
     - 
 		id: background-primary
 		title: background-primary(dark mode)
-        title.zh: background-primary（暗色模式）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -774,7 +676,6 @@ settings:
     - 
 		id: background-primary-alt
 		title: background-primary-alt(dark mode)
-        title.zh: background-primary-alt（暗色模式）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -783,7 +684,6 @@ settings:
     - 
 		id: background-secondary
 		title: background-secondary(dark mode)
-        title.zh: background-secondary（暗色模式）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -792,7 +692,6 @@ settings:
     - 
 		id: background-secondary-alt
 		title: background-secondary-alt(dark mode)
-        title.zh: background-secondary-alt（暗色模式）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -801,7 +700,6 @@ settings:
     - 
 		id: background-tertiary
 		title: background-tertiary(dark mode)
-        title.zh: background-tertiary（暗色模式）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -810,7 +708,6 @@ settings:
     - 
 		id: workspace-background-translucent
 		title: workspace-background-translucent(dark mode)
-        title.zh: workspace-background-translucent（暗色模式）
 		type: variable-themed-color
 		opacity: true
 		format: hsl
@@ -819,7 +716,6 @@ settings:
     - 
 		id: background-modifier-hover
 		title: background-modifier-hover(dark mode)
-        title.zh: background-modifier-hover（暗色模式）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -828,7 +724,6 @@ settings:
     - 
 		id: background-modifier-active-hover
 		title: background-modifier-active-hover(dark mode)
-        title.zh: background-modifier-active-hover（暗色模式）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -837,7 +732,6 @@ settings:
     - 
 		id: background-modifier-border
 		title: background-modifier-border(dark mode)
-        title.zh: background-modifier-border（暗色模式）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -846,7 +740,6 @@ settings:
     - 
 		id: background-modifier-border-hover
 		title: background-modifier-border-hover(dark mode)
-        title.zh: background-modifier-border-hover（暗色模式）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -855,7 +748,6 @@ settings:
     - 
 		id: background-modifier-border-focus
 		title: background-modifier-border-focus(dark mode)
-        title.zh: background-modifier-border-focus（暗色模式）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -864,21 +756,18 @@ settings:
     - 
         id: Foreground-header-dark
         title: Foreground
-        title.zh: 前景
         type: heading
         collapsed: ture
         level: 3
     - 
         id: text-color-dark
         title: Text & icon color
-        title.zh: 文本 & 图标色
         type: heading
         collapsed: ture
         level: 4
     - 
         id: text-normal
 		title: text-normal(dark mode)
-        title.zh: text-normal（暗色模式）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -886,7 +775,6 @@ settings:
     - 
         id: text-muted
 		title: text-muted(dark mode)
-        title.zh: text-muted（暗色模式）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -894,7 +782,6 @@ settings:
     - 
         id: text-faint
 		title: text-faint(dark mode)
-        title.zh: text-faint（暗色模式）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -902,7 +789,6 @@ settings:
     - 
         id: text-accent
 		title: text-accent(dark mode)
-        title.zh: text-accent（暗色模式）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -910,7 +796,6 @@ settings:
     - 
         id: text-accent-hover
 		title: text-accent-hover(dark mode)
-        title.zh: text-accent-hover（暗色模式）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -918,7 +803,6 @@ settings:
     - 
         id: text-on-accent
 		title: text-on-accent(dark mode)
-        title.zh: text-on-accent（暗色模式）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -926,7 +810,6 @@ settings:
     - 
         id: text-on-accent-inverted
 		title: text-on-accent-inverted(dark mode)
-        title.zh: text-on-accent-inverted（暗色模式）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -934,14 +817,12 @@ settings:
     - 
         id: interactive-color-dark
         title: Interactive color
-        title.zh: 交互色
         type: heading
         collapsed: ture
         level: 4
     - 
         id: interactive-normal
         title: interactive-normal(dark mode)
-        title.zh: interactive-normal（暗色模式）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -949,7 +830,6 @@ settings:
     - 
         id: interactive-hover
         title: interactive-hover(dark mode)
-        title.zh: interactive-hover（暗色模式）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -957,7 +837,6 @@ settings:
     - 
         id: interactive-accent
 		title: interactive-accent(dark mode)
-		title.zh: interactive-accent（暗色模式）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -965,7 +844,6 @@ settings:
     - 
         id: interactive-accent-hsl
 		title: interactive-accent-hsl(dark mode)
-		title.zh: interactive-accent-hsl（暗色模式）
 		type: variable-themed-color
 		format: hsl-values
 		default-light: '#'
@@ -973,7 +851,6 @@ settings:
     - 
         id: interactive-accent-hover
 		title: interactive-accent-hover(dark mode)
-		title.zh: interactive-accent-hover（暗色模式）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -981,44 +858,36 @@ settings:
     - 
         id: Card-dark
         title: Card
-        title.zh: 卡片
         type: heading
         collapsed: true
         level: 3
     - 
         id: card-border-radius-dark
         title: Custom card border radius (dark mode)
-        title.zh: 自定义 卡片的圆角大小（暗色模式）
         description: Input your border-radius value here
-        description.zh: 在这里输入你的 border-radius 值
         type: variable-text
         default: 8px
     - 
         id: card-shadow-dark
         title: Custom card shadow (dark mode)
-        title.zh: 自定义 卡片阴影（暗色模式）
         description: Input your box-shadow value here
-        description.zh: 在这里输入你的 box-shadow 值
         type: variable-text
         default: ''
     - 
         id: Active-states-dark
         title: Active states
-        title.zh: 激活态
         type: heading
         collapsed: true
         level: 3
     - 
         id: Active-states-Tabs-dark
         title: Active states(Tabs)
-        title.zh: 激活态（Tabs）
         type: heading
         collapsed: true
         level: 4
     - 
 		id: color-activated-tab-header-dark
 		title: activated Tab header color(dark mode)
-        title.zh: 已激活Tab的标头颜色（暗色模式）
 		type: variable-color
         opacity: ture
         format: hex
@@ -1030,51 +899,40 @@ settings:
     - 
         id: color-to-tab-icon-dark
         title: Apply custom color to the "close" icon(dark mode)
-        title.zh: 将自定义颜色应用于“关闭”图标（暗色模式）
         type: class-toggle
     - 
         id: border-radius-activated-tab-header-dark
         title: activated Tab header border radius(dark mode)
-        title.zh: 已激活Tab的标头圆角大小（暗色模式）
         description: Input any CSS border-radius value
-        description.zh: 输入任意 CSS border-radius 值
         type: variable-text
         default: 6px
     - 
         id: background-activated-tab-header-dark
         title: activated Tab header background(dark mode)
-        title.zh: 已激活Tab的标头背景（暗色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: shadow-activated-tab-header-dark
         title: activated Tab header shadow(dark mode)
-        title.zh: 已激活Tab的标头阴影（暗色模式）
         description: Input any CSS box-shadow value
-        description.zh: 输入任意 CSS box-shadow 值
         type: variable-text
         default: ''
     - 
 		id: color-activated-tab-header-underline-dark
 		title: activated Tab header underline color(dark mode)
-        title.zh: 已激活Tab的标头下划线颜色（暗色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: Active-states-file-explorer-dark
         title: Active states(file explorer)
-        title.zh: 激活态（文件列表）
         type: heading
         collapsed: true
         level: 4
     - 
         id: Active-states-file-explorer-select-dark
         title: Activated file style(dark mode)
-        title.zh: 已激活文件 风格（暗色模式）
         type: class-select
         allowEmpty: false
         default: activated-file-default-dark
@@ -1090,7 +948,6 @@ settings:
     - 
 		id: color-activated-file-dark
 		title: Activated file color(dark mode)
-        title.zh: 已激活文件的颜色（暗色模式）
 		type: variable-color
         opacity: ture
         format: hex
@@ -1102,156 +959,120 @@ settings:
     - 
         id: border-radius-activated-file-dark
         title: Activated file border radius(dark mode)
-        title.zh: 已激活文件的圆角大小（暗色模式）
         description: Input any CSS border-radius value
-        description.zh: 输入任意 CSS border-radius 值
         type: variable-text
         default: 4px
     - 
         id: background-activated-file-dark
         title: Activated file background(dark mode)
-        title.zh: 已激活文件的背景（暗色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: shadow-activated-file-dark
         title: Activated file shadow(dark mode)
-        title.zh: 已激活文件的阴影（暗色模式）
         description: Input any CSS box-shadow value
-        description.zh: 输入任意 CSS box-shadow 值
         type: variable-text
         default: ''
     - 
         id: UI-Controls-dark
         title: UI Controls
-        title.zh: UI 控件
         type: heading
         collapsed: ture
         level: 3
     - 
         id: input-radius-dark
         title: input-radius(dark mode)
-        title.zh: input-radius（暗色模式）
         description: border radius of button, input, etc.
-        description.zh: 按钮，输入框等的圆角大小
         type: variable-number
         default: 5
         format: px
     - 
         id: input-shadow-dark
         title: input-shadow(dark mode)
-        title.zh: input-shadow（暗色模式）
         description: shadow of button,dropdown, etc. Accepts any CSS box-shadow value
-        description.zh: 按钮，下拉菜单等的阴影 接受任意 CSS box-shadow 值
         type: variable-text
         default: ''
     - 
         id: input-shadow-hover-dark
         title: input-shadow-hover(dark mode)
-        title.zh: input-shadow-hover（暗色模式）
         description: shadow of button,dropdown, etc.(hovered) Accepts any CSS box-shadow value
-        description.zh: 按钮，下拉菜单等的阴影（鼠标悬停时） 接受任意 CSS box-shadow 值
         type: variable-text
         default: ''
     - 
         id: toggle-dark
         title: toggle switch
-        title.zh: 滑动开关
         type: heading
         collapsed: ture
         level: 4
     - 
         id: toggle-thumb-color-dark
         title: toggle-thumb-color(dark mode)
-        title.zh: toggle-thumb-color（暗色模式）
         description: background color of toggle thumb Accepts any CSS background-color value
-        description.zh: 开关滑块的背景色 接受任意 CSS background-color 值
         type: variable-text
         default: ''
     - 
         id: toggle-thumb-enabled-color-dark
         title: toggle-thumb-enabled-color(dark mode)
-        title.zh: toggle-thumb-enabled-color（暗色模式）
         description: background color of toggle thumb(enabled) Accepts any CSS background-color value
-        description.zh: 开关滑块的背景色（开启时） 接受任意 CSS background-color 值
         type: variable-text
         default: ''
     - 
         id: toggle-thumb-shadow-dark
         title: toggle-thumb-shadow(dark mode)
-        title.zh: toggle-thumb-shadow（暗色模式）
         description: shadow of toggle thumb Accepts any CSS box-shadow value
-        description.zh: 开关滑块的阴影 接受任意 CSS box-shadow 值
         type: variable-text
         default: ''
     - 
         id: toggle-thumb-enabled-shadow-dark
         title: toggle-thumb-enabled-shadow(dark mode)
-        title.zh: toggle-thumb-enabled-shadow（暗色模式）
         description: shadow of toggle thumb(enabled) Accepts any CSS box-shadow value
-        description.zh: 开关滑块的阴影（开启时） 接受任意 CSS box-shadow 值
         type: variable-text
         default: ''
 
     - 
         id: toggle-track-color-dark
         title: toggle-track-color(dark mode)
-        title.zh: toggle-track-color（暗色模式）
         description: background color of toggle track Accepts any CSS background-color value
-        description.zh: 开关滑轨的背景色 接受任意 CSS background-color 值
         type: variable-text
         default: ''
     - 
         id: toggle-track-enabled-color-dark
         title: toggle-track-enabled-color(dark mode)
-        title.zh: toggle-track-enabled-color（暗色模式）
         description: background color of toggle track(enabled) Accepts any CSS background-color value
-        description.zh: 开关滑轨的背景色（开启时） 接受任意 CSS background-color 值
         type: variable-text
         default: ''
     - 
         id: toggle-track-shadow-dark
         title: toggle-track-shadow(dark mode)
-        title.zh: toggle-track-shadow（暗色模式）
         description: shadow of toggle track Accepts any CSS box-shadow value
-        description.zh: 开关滑轨的阴影 接受任意 CSS box-shadow 值
         type: variable-text
         default: ''
     - 
         id: toggle-track-hovered-shadow-dark
         title: toggle-track-hovered-shadow(dark mode)
-        title.zh: toggle-track-hovered-shadow（暗色模式）
         description: shadow of toggle track(hovered) Accepts any CSS box-shadow value
-        description.zh: 开关滑轨的阴影（鼠标悬停时） 接受任意 CSS box-shadow 值
         type: variable-text
         default: ''
     - 
         id: Miscellaneous-dark
         title: Miscellaneous
-        title.zh: 杂项
         type: heading
         collapsed: true
         level: 3
     - 
         id: card-highlight-dark
         title: Highlight active card
-        title.zh: 高亮当前活动卡片
         description: Only applicable for card layout
-        description.zh: 仅限卡片式布局
         type: class-toggle
     - 
         id: workspace-divider-transparent-dark
         title: Visually remove divider effect in workspace
-        title.zh: 在视觉上移除工作区的分隔线效果
         description: For default layout
-        description.zh: 针对默认布局
         type: class-toggle
 	- 
 		id: link-external-color
 		title: External link color
-        title.zh: 外部链接颜色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1259,7 +1080,6 @@ settings:
 	- 
 		id: link-external-color-hover
 		title: External link color (hover)
-        title.zh: 外部链接颜色（鼠标悬停时）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1275,35 +1095,29 @@ settings:
     - 
         id: line-emphasis
         title: Focus indicator
-        title.zh: 焦点指示器
         type: heading
         collapsed: ture
         level: 3
     - 
         id: line-hover-indicator-info
         description: "Display a vertical line indicator before focus line"
-        description.zh: "在焦点行前显示一个竖线指示器"
         type: info-text
         markdown: true
     - 
         id: line-hover-indicator
         title: Enable Focus indicator
-        title.zh: 启用 焦点指示器
         type: class-toggle
     - 
         id: focus-indicator-list-level
         title: indicate list level
-        title.zh: 指示列表层级
         type: class-toggle
     - 
         id: focus-indicator-codeblock-line-number
         title: indicate codeblock line number
-        title.zh: 指示代码块行号
         type: class-toggle
     - 
 		id: hover-indicator-color
 		title: Customize indicator color
-        title.zh: 自定义指示器的颜色
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -1312,25 +1126,21 @@ settings:
     - 
         id: border-focus-mode-heading
         title: Focus mode
-        title.zh: 专注模式
         type: heading
         collapsed: ture
         level: 3
     - 
         id: border-focus-mode-info
         description: "Highlight active line"
-        description.zh: "突出显示当前活动行"
         type: info-text
         markdown: true
     - 
         id: border-focus-mode
         title: Enable focus mode
-        title.zh: 启用 专注模式
         type: class-toggle
     - 
 		id: line-active-bg
 		title: Active line background color
-        title.zh: 活动行背景色
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -1339,7 +1149,6 @@ settings:
     - 
         id: line-normal-opacity
         title: Normal line opacity
-        title.zh: 普通行透明度
         type: variable-number-slider
         default: 0.5
         min: 0.05
@@ -1348,19 +1157,16 @@ settings:
     - 
         id: Editor-background-pattern
         title: Editor background pattern
-        title.zh: 编辑器背景图案
         type: heading
         collapsed: true
         level: 3
     - 
         id: editor-grid-background-pattren
         title: Enable grid background pattern
-        title.zh: 启用 网格背景图案
         type: class-toggle
     - 
 		id: grid-background-pattern-color
 		title: Customize grid background pattern color
-        title.zh: 自定义 网格背景图案颜色
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -1369,75 +1175,60 @@ settings:
     - 
         id: grid-background-pattern-size
         title: Custom grid background pattern size
-        title.zh: 自定义 网格背景图案尺寸
         description: Accepts any CSS background-size value
-        description.zh: 接受任何 CSS background-size 值
         type: variable-text
         default: 36px
     - 
         id: Headings
         title: Headings
-        title.zh: 标题
         type: heading
         collapsed: true
         level: 3
     - 
         id: collapse-icon-restore
         title: Restore the collapse icon before headings
-        title.zh: 还原标题前的折叠图标
         type: class-toggle
     - 
 		id: heading-indicator-off
 		title: Remove headings indicator
-		title.zh: 移除标题左侧的指示器
 		type: class-toggle
 		default: false
     - 
 		id: Inline-title
 		title: Inline Title
-        title.zh: 页内标题
 		type: heading
 		level: 4
 		collapsed: true
     - 
         id: inline-title-divider-remove
         title: Remove inline title divider
-        title.zh: 移除页内标题分隔线
         type: class-toggle
     - 
 		id: inline-title-font
 		title: inline title font
-        title.zh: 页内标题 字体
 		type: variable-text
 		default: ''
 	- 
 		id: inline-title-size
 		title: inline title size
-        title.zh: 页内标题 字体大小
         description: Accepts any CSS font-size value
-        description.zh: 接受任何 CSS font-size 值
 		type: variable-text
 		default: 1.60em
 	- 
         id: inline-title-weight
         title: inline title weight
-        title.zh: 页内标题 字重
         description: Accepts a value from 100 to 900
-        description.zh: 接受 100-900 的值
         type: variable-number
         default: 700
     - 
 		id: inline-title-text-transform
 		title: inline title text-transform
-		title.zh: 页内标题 text-transform
 		description: Accepts any CSS text-transform value
-		description.zh: 接受任何 CSS text-transform 值
 		type: variable-text
 		default: ''
     - 
         id: inline-title-color-select
         title: inline title text color
-        title.zh: 页内标题 文本颜色
         type: class-select
         allowEmpty: false
         default: inline-title-color-default
@@ -1449,7 +1240,6 @@ settings:
 	- 
 		id: inline-title-color
 		title: Customize inline title text color
-        title.zh: 自定义 页内标题 文本颜色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1457,50 +1247,40 @@ settings:
     - 
 		id: level-1-headings
 		title: Level 1 Headings
-        title.zh: 一级标题
 		type: heading
 		level: 4
 		collapsed: true
     - 
 		id: h1-divider-on
 		title: Enable H1 divider
-		title.zh: 启用H1分隔线
 		type: class-toggle
 		default: false
 	- 
 		id: h1-font
 		title: H1 font
-        title.zh: H1 字体
 		type: variable-text
 		default: ''
 	- 
 		id: h1-size
 		title: H1 font size
-        title.zh: H1 字体大小
         description: Accepts any CSS font-size value
-        description.zh: 接受任何 CSS font-size 值
 		type: variable-text
 		default: 1.60em
 	- 
         id: h1-weight
         title: H1 font weight
-        title.zh: H1 字重
         description: Accepts a value from 100 to 900
-        description.zh: 接受 100-900 的值
         type: variable-number
         default: 700
     - 
 		id: h1-text-transform
 		title: H1 text-transform
-		title.zh: H1 text-transform
 		description: Accepts any CSS text-transform value
-		description.zh: 接受任何 CSS text-transform 值
 		type: variable-text
 		default: ''
     - 
 		id: h1-accent-color
 		title: Customize H1 accent color
-        title.zh: 自定义 H1 强调色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1508,7 +1288,6 @@ settings:
     - 
         id: h1-color-select
         title: H1 text color
-        title.zh: H1 文本颜色
         type: class-select
         allowEmpty: false
         default: h1-color-default
@@ -1520,50 +1299,40 @@ settings:
     - 
 		id: level-2-headings
 		title: Level 2 Headings
-        title.zh: 二级标题
 		type: heading
 		level: 4
 		collapsed: true
     - 
 		id: h2-divider-on
 		title: Enable H2 divider
-		title.zh: 启用H2分隔线
 		type: class-toggle
 		default: false
 	- 
 		id: h2-font
 		title: H2 font
-        title.zh: H2 字体
 		type: variable-text
 		default: ''
 	- 
 		id: h2-size
 		title: H2 font size
-        title.zh: H2 字体大小
         description: Accepts any CSS font-size value
-        description.zh: 接受任何 CSS font-size 值
 		type: variable-text
 		default: 1.44em
 	- 
         id: h2-weight
         title: H2 font weight
-        title.zh: H2 字重
         description: Accepts a value from 100 to 900
-        description.zh: 接受 100-900 的值
         type: variable-number
         default: 675
     - 
 		id: h2-text-transform
 		title: H2 text-transform
-		title.zh: H2 text-transform
 		description: Accepts any CSS text-transform value
-		description.zh: 接受任何 CSS text-transform 值
 		type: variable-text
 		default: ''
     - 
         id: h2-accent-color
 		title: Customize H2 accent color
-        title.zh: 自定义 H2 强调色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1571,7 +1340,6 @@ settings:
     - 
         id: h2-color-select
         title: H2 text color
-        title.zh: H2 文本颜色
         type: class-select
         allowEmpty: false
         default: h2-color-default
@@ -1583,50 +1351,40 @@ settings:
     - 
 		id: level-3-headings
 		title: Level 3 Headings
-        title.zh: 三级标题
 		type: heading
 		level: 4
 		collapsed: true
     - 
 		id: h3-divider-on
 		title: Enable H3 divider
-		title.zh: 启用H3分隔线
 		type: class-toggle
 		default: false
 	- 
 		id: h3-font
 		title: H3 font
-        title.zh: H3 字体
 		type: variable-text
 		default: ''
 	- 
 		id: h3-size
 		title: H3 font size
-        title.zh: H3 字体大小
         description: Accepts any CSS font-size value
-        description.zh: 接受任何 CSS font-size 值
 		type: variable-text
 		default: 1.30em
 	- 
         id: h3-weight
         title: H3 font weight
-        title.zh: H3 字重
         description: Accepts a value from 100 to 900
-        description.zh: 接受 100-900 的值
         type: variable-number
         default: 650
     - 
 		id: h3-text-transform
 		title: H3 text-transform
-		title.zh: H3 text-transform
 		description: Accepts any CSS text-transform value
-		description.zh: 接受任何 CSS text-transform 值
 		type: variable-text
 		default: ''
     - 
         id: h3-accent-color
 		title: Customize H3 accent color
-        title.zh: 自定义 H3 强调色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1634,7 +1392,6 @@ settings:
     - 
         id: h3-color-select
         title: H3 text color
-        title.zh: H3 文本颜色
         type: class-select
         allowEmpty: false
         default: h3-color-default
@@ -1646,50 +1403,40 @@ settings:
     - 
 		id: level-4-headings
 		title: Level 4 Headings
-        title.zh: 四级标题
 		type: heading
 		level: 4
 		collapsed: true
     - 
 		id: h4-divider-on
 		title: Enable H4 divider
-		title.zh: 启用H4分隔线
 		type: class-toggle
 		default: false
 	- 
 		id: h4-font
 		title: H4 font
-        title.zh: H4 字体
 		type: variable-text
 		default: ''
 	- 
 		id: h4-size
 		title: H4 font size
-        title.zh: H4 字体大小
         description: Accepts any CSS font-size value
-        description.zh: 接受任何 CSS font-size 值
 		type: variable-text
 		default: 1.19em
 	- 
         id: h4-weight
         title: H4 font weight
-        title.zh: H4 字重
         description: Accepts a value from 100 to 900
-        description.zh: 接受 100-900 的值
         type: variable-number
         default: 625
     - 
 		id: h4-text-transform
 		title: H4 text-transform
-    	title.zh: H4 text-transform
 		description: Accepts any CSS text-transform value
-		description.zh: 接受任何 CSS text-transform 值
 		type: variable-text
 		default: ''
     - 
         id: h4-accent-color
 		title: Customize H4 accent color
-        title.zh: 自定义 H4 强调色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1697,7 +1444,6 @@ settings:
     - 
         id: h4-color-select
         title: H4 text color
-        title.zh: H4 文本颜色
         type: class-select
         allowEmpty: false
         default: h4-color-default
@@ -1709,50 +1455,40 @@ settings:
     - 
 		id: level-5-headings
 		title: Level 5 Headings
-        title.zh: 五级标题
 		type: heading
 		level: 4
 		collapsed: true
     - 
 		id: h5-divider-on
 		title: Enable H5 divider
-		title.zh: 启用H5分隔线
 		type: class-toggle
 		default: false
 	- 
 		id: h5-font
 		title: H5 font
-        title.zh: H5 字体
 		type: variable-text
 		default: ''
 	- 
 		id: h5-size
 		title: H5 font size
-        title.zh: H5 字体大小
         description: Accepts any CSS font-size value
-        description.zh: 接受任何 CSS font-size 值
 		type: variable-text
 		default: 1.11em
 	- 
         id: h5-weight
         title: H5 font weight
-        title.zh: H5 字重
         description: Accepts a value from 100 to 900
-        description.zh: 接受 100-900 的值
         type: variable-number
         default: 600
     - 
 		id: h5-text-transform
 		title: H5 text-transform
-		title.zh: H5 text-transform
 		description: Accepts any CSS text-transform value
-		description.zh: 接受任何 CSS text-transform 值
 		type: variable-text
 		default: ''
     - 
         id: h5-accent-color
 		title: Customize H5 accent color
-        title.zh: 自定义 H5 强调色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1760,7 +1496,6 @@ settings:
     - 
         id: h5-color-select
         title: H5 text color
-        title.zh: H5 文本颜色
         type: class-select
         allowEmpty: false
         default: h5-color-default
@@ -1772,50 +1507,40 @@ settings:
 	- 
 		id: level-6-headings
 		title: Level 6 Headings
-        title.zh: 六级标题
 		type: heading
 		level: 4
 		collapsed: true
     - 
 		id: h6-divider-on
 		title: Enable H6 divider
-		title.zh: 启用H6分隔线
 		type: class-toggle
 		default: false
 	- 
 		id: h6-font
 		title: H6 font
-        title.zh: H6 字体
 		type: variable-text
 		default: ''
 	- 
 		id: h6-size
 		title: H6 font size
-        title.zh: H6 字体大小
         description: Accepts any CSS font-size value
-        description.zh: 接受任何 CSS font-size 值
 		type: variable-text
 		default: 1.05em
 	- 
         id: h6-weight
         title: H6 font weight
-        title.zh: H6 字重
         description: Accepts a value from 100 to 900
-        description.zh: 接受 100-900 的值
         type: variable-number
         default: 575
     - 
 		id: h6-text-transform
 		title: H6 text-transform
-		title.zh: H6 text-transform
 		description: Accepts any CSS text-transform value
-		description.zh: 接受任何 CSS text-transform 值
 		type: variable-text
 		default: ''
     - 
         id: h6-accent-color
 		title: Customize H6 accent color
-        title.zh: 自定义 H6 强调色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1823,7 +1548,6 @@ settings:
     - 
         id: h6-color-select
         title: H6 text color
-        title.zh: H6 文本颜色
         type: class-select
         allowEmpty: false
         default: h6-color-default
@@ -1835,51 +1559,43 @@ settings:
     - 
         id: Paragraph
         title: Paragraph
-        title.zh: 段落
         type: heading
         collapsed: true
         level: 3
     - 
 		id: text-align-justify
 		title: Justify paragraph text
-		title.zh: 段落两端对齐
 		type: class-toggle
 		default: false
 	- 
         id: line-height-customize
         title: Paragraph line height
-        title.zh: 段落行高
         type: variable-number
         default: 1.5
 	- 
 		id: file-line-width
 		title: Paragraph line width （Need to turn on “Readable line length”）
-        title.zh:  段落行宽（需开启“缩减栏宽”）
 		type: variable-text
 		default: 700px
     - 
 		id: p-spacing
 		title: Paragraph spacing (Reading mode)
-        title.zh:  段落间距（阅读模式）
 		type: variable-text
 		default: 1em
     - 
 		id: p-spacing-br
 		title: Paragraph spacing also takes effect after a line break (Reading mode)
-		title.zh: 段间距也对换行后的内容生效（阅读模式）
 		type: class-toggle
 		default: false
     - 
         id: Text
         title: Text
-        title.zh: 文本
         type: heading
         collapsed: true
         level: 3
     - 
         id: bold-color
 		title: Bold text color
-        title.zh: 粗体颜色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1887,7 +1603,6 @@ settings:
     - 
         id: italic-color
 		title: Italic text color
-        title.zh: 斜体颜色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1895,7 +1610,6 @@ settings:
     - 
         id: text-highlight-bg
 		title: text highlight bg color
-        title.zh: 文本高亮背景颜色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1903,7 +1617,6 @@ settings:
     - 
 		id: inline-code-normal
 		title: inline code text color
-        title.zh: 内联代码颜色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1911,30 +1624,24 @@ settings:
     - 
         id: inline-code-background-light
         title: Customize inline code background (light mode)
-        title.zh: 自定义 内联代码背景（亮色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: inline-code-background-dark
         title: Customize inline code background (dark mode)
-        title.zh: 自定义 内联代码背景（暗色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: Links
         title: Links
-        title.zh: 链接
         type: heading
         collapsed: true
         level: 3
 	- 
 		id: link-color
 		title: Link color
-        title.zh: 链接颜色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1942,7 +1649,6 @@ settings:
 	- 
 		id: link-color-hover
 		title: Link color (hover)
-        title.zh: 链接颜色（鼠标悬停时）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1950,38 +1656,30 @@ settings:
 	- 
 		id: link-decoration
 		title: Link decoration
-        title.zh: 链接装饰
         description: Accepts any CSS text-decoration-line value
-        description.zh: 接受任何 CSS text-decoration-line 值
 		type: variable-text
 		default: underline
 	- 
 		id: link-decoration-hover
 		title: Link decoration (hover)
-        title.zh: 链接装饰（鼠标悬停时）
         description: Accepts any CSS text-decoration-line value
-        description.zh: 接受任何 CSS text-decoration-line 值
 		type: variable-text
 		default: underline
 	- 
 		id: link-decoration-thickness
 		title: Link decoration thickness
-        title.zh: 链接装饰厚度
         description: Accepts any CSS text-decoration-thickness value
-        description.zh: 接受任何 CSS text-decoration-thickness 值
 		type: variable-text
 		default: auto
     - 
 		id: link-unresolved
 		title: Unresolved link
-        title.zh: 未创建链接
 		type: heading
 		level: 4
 		collapsed: true
 	- 
 		id: link-unresolved-color
 		title: Unresolved link color
-        title.zh: 未创建链接颜色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -1989,7 +1687,6 @@ settings:
     - 
 		id: link-unresolved-opacity
 		title: Unresolved link opacity
-        title.zh: 未创建链接透明度
 		type: variable-number-slider
 		default: 0.7
 		min: 0.25
@@ -1998,23 +1695,18 @@ settings:
 	- 
 		id: link-unresolved-filter
 		title: Unresolved link filter
-        title.zh: 未创建链接 filter
         description: Accepts any CSS filter value
-        description.zh: 接受任何 CSS filter 值
 		type: variable-text
 		default: none
 	- 
 		id: link-unresolved-decoration-style
 		title: Unresolved link decoration style
-        title.zh: 未创建链接装饰风格
         description: Accepts any CSS text-decoration-style value
-        description.zh: 接受任何 CSS text-decoration-style 值
 		type: variable-text
 		default: solid
 	- 
 		id: link-unresolved-decoration-color
 		title: Unresolved link decoration color
-        title.zh: 未创建链接装饰颜色
 		type: variable-themed-color
 		format: hex
 		opacity:  true
@@ -2023,14 +1715,12 @@ settings:
     - 
 		id: links-external
 		title: External links
-        title.zh: 外部链接
 		type: heading
 		level: 4
 		collapsed: true
 	- 
 		id: link-external-color
 		title: External link color
-        title.zh: 外部链接颜色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -2038,7 +1728,6 @@ settings:
 	- 
 		id: link-external-color-hover
 		title: External link color (hover)
-        title.zh: 外部链接颜色（鼠标悬停时）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -2046,56 +1735,45 @@ settings:
     - 
 		id: link-external-decoration
 		title: External link decoration
-        title.zh: 外部链接装饰
         description: Accepts any CSS text-decoration-line value
-        description.zh: 接受任何 CSS text-decoration-line 值
 		type: variable-text
 		default: underline
 	- 
 		id: link-external-decoration-hover
 		title: External link decoration (hover)
-        title.zh: 外部链接装饰（鼠标悬停时）
         description: Accepts any CSS text-decoration-line value
-        description.zh: 接受任何 CSS text-decoration-line 值
 		type: variable-text
 		default: underline
 	- 
 		id: link-external-filter
 		title: External link filter
-        title.zh: 外部链接 filter
         description: Accepts any CSS filter value
-        description.zh: 接受任何 CSS filter 值
 		type: variable-text
 		default: none
 	- 
         id: Lists
         title: Lists
-        title.zh: 列表
         type: heading
         collapsed: true
         level: 3
     - 
 		id: list-indent
 		title: list indent
-        title.zh:  列表缩进
 		type: variable-text
 		default: 2.25em
     - 
 		id: list-spacing
 		title: list spacing
-        title.zh:  列表间距
 		type: variable-text
 		default: 0.075em
     - 
 		id: list-bullet-size
 		title: list marker size
-        title.zh: 列表标记大小
 		type: variable-text
 		default: 0.3em
 	- 
 		id: list-marker-color
 		title: list marker color
-        title.zh: 列表标记颜色
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -2103,7 +1781,6 @@ settings:
 	- 
 		id: list-marker-color-hover
 		title: list marker color (hover)
-        title.zh: 列表标记颜色（鼠标悬停时）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -2111,7 +1788,6 @@ settings:
     - 
 		id: list-marker-color-collapsed
 		title: list marker color (collapsed)
-        title.zh: 列表标记颜色（折叠时）
 		type: variable-themed-color
 		format: hex
 		default-light: '#'
@@ -2119,20 +1795,17 @@ settings:
     - 
 		id: ul-marker-restore
 		title: Restore default style of unordered list
-        title.zh: 恢复无序列表的默认样式
 		type: class-toggle
 		default: false
     - 
         id: Tags
         title: Tags
-        title.zh: 标签
         type: heading
         collapsed: true
         level: 3
     - 
 		id: tag-color
 		title: Tag text color
-        title.zh: 标签文本颜色
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2141,7 +1814,6 @@ settings:
 	- 
 		id: tag-background
 		title: Tag background color
-        title.zh: 标签背景颜色
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2150,7 +1822,6 @@ settings:
 	- 
 		id: tag-background-hover
 		title: Tag background color (hover)
-        title.zh: 标签背景颜色（鼠标悬停时）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2159,14 +1830,12 @@ settings:
     - 
         id: Table
         title: Table
-        title.zh: 表格
         type: heading
         collapsed: true
         level: 3
 	- 
 		id: table-header-color
 		title: Customize table header color
-        title.zh: 自定义 表头颜色（亮色模式）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2175,23 +1844,18 @@ settings:
     - 
         id: table-header-background-light
         title: Customize table header background (light mode)
-        title.zh: 自定义 表头背景（亮色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: table-header-background-dark
         title: Customize table header background (dark mode)
-        title.zh: 自定义 表头背景（暗色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: table-width-select
         title: Table width
-        title.zh: 表格宽度
         type: class-select
         allowEmpty: false
         default: table-width-default
@@ -2205,9 +1869,7 @@ settings:
     - 
         id: table-width
         title: customize table width
-        title.zh: 自定义表格宽度
         description: () percent of the editor panel width
-        description.zh: 编辑器面板宽度的百分之（）
         type: variable-number-slider
         default: 88
         min: 10
@@ -2217,33 +1879,27 @@ settings:
     - 
         id: Image
         title: Image
-        title.zh: 图片
         type: heading
         collapsed: true
         level: 3
     - 
         id: img-center-align
         title: center-align the image
-        title.zh: 图像居中显示
         type: class-toggle
     - 
         id: img-darken
         title: darken image in dark mode
-        title.zh: 在暗黑模式下暗化图像
         description: Hover to restore image
-        description.zh: 鼠标经过时还原
         type: class-toggle
     - 
         id: Code-heading
         title: Codeblock
-        title.zh: 代码块
         type: heading
         collapsed: true
         level: 3
     - 
         id: codeblock-style-select
         title: Codeblock theme
-        title.zh: 代码块主题
         type: class-select
         allowEmpty: false
         default: codeblock-style-customize
@@ -2261,39 +1917,30 @@ settings:
     - 
         id: code-background-light
         title: Customize codeblock background (light mode)
-        title.zh: 自定义 代码块背景（亮色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: code-border-light
         title: Customize codeblock border (light mode)
-        title.zh: 自定义 代码块边框（亮色模式）
         description: Input any CSS border value
-        description.zh: 输入任意 CSS border 值
         type: variable-text
         default: ''
     - 
         id: code-background-dark
         title: Customize codeblock background (dark mode)
-        title.zh: 自定义 代码块背景（暗色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: code-border-dark
         title: Customize codeblock border (dark mode)
-        title.zh: 自定义 代码块边框（暗色模式）
         description: Input any CSS border value
-        description.zh: 输入任意 CSS border 值
         type: variable-text
         default: ''
     - 
 		id: code-normal
 		title: code-normal
-        title.zh: code-normal
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2302,7 +1949,6 @@ settings:
     - 
 		id: code-comment
 		title: code-comment
-        title.zh: code-comment
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2311,7 +1957,6 @@ settings:
     - 
         id: code-function
 		title: code-function
-        title.zh: code-function
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2320,7 +1965,6 @@ settings:
     - 
         id: code-important
 		title: code-important
-        title.zh: code-important
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2329,7 +1973,6 @@ settings:
     - 
         id: code-keyword
 		title: code-keyword
-        title.zh: code-keyword
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2338,7 +1981,6 @@ settings:
     - 
         id: code-operator
 		title: code-operator
-        title.zh: code-operator
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2347,7 +1989,6 @@ settings:
     - 
         id: code-property
 		title: code-property
-        title.zh: code-property
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2356,7 +1997,6 @@ settings:
     - 
         id: code-punctuation
 		title: code-punctuation
-        title.zh: code-punctuation
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2365,7 +2005,6 @@ settings:
     - 
         id: code-string
 		title: code-string
-        title.zh: code-string
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2374,7 +2013,6 @@ settings:
     - 
         id: code-tag
 		title: code-tag
-        title.zh: code-tag
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2383,7 +2021,6 @@ settings:
     - 
         id: code-value
 		title: code-value
-        title.zh: code-value
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2392,37 +2029,30 @@ settings:
     - 
         id: Blockquote-heading
         title: Blockquote
-        title.zh: 块引用
         type: heading
         collapsed: true
         level: 3
     - 
         id: blockquote-background-light
         title: Customize blockquote background (light mode)
-        title.zh: 自定义 块引用背景（亮色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: blockquote-background-dark
         title: Customize blockquote background (dark mode)
-        title.zh: 自定义 块引用背景（暗色模式）
         description: Input any CSS background value
-        description.zh: 输入任意 CSS background 值
         type: variable-text
         default: ''
     - 
         id: Callouts
         title: Callouts
-        title.zh: 标注
         type: heading
         collapsed: true
         level: 3
     - 
         id: callout-style-select
         title: callout style
-        title.zh: 标注风格
         type: class-select
         allowEmpty: false
         default: callout-style-customize
@@ -2440,15 +2070,12 @@ settings:
     - 
 		id: callout-border-width
 		title: callout border width
-        title.zh: 标注边框大小
         type: variable-text
         description: Input any CSS border-width value
-        description.zh: 输入任意 CSS border-width 值
         default: 0px
     - 
         id: callout-border-opacity
         title: callout border opacity
-        title.zh: 标注边框透明度
         type: variable-number-slider
         default: 0.25
         min: 0
@@ -2457,23 +2084,18 @@ settings:
     - 
 		id: callout-padding
 		title: callout padding
-        title.zh: 标注边距
         description: Accepts any CSS padding value
-        description.zh: 接受任何 CSS padding 值
 		type: variable-text
 		default: ''
     - 
         id: callout-radius
         title: callout radius
-        title.zh: 标注圆角
         description: Input your border-radius value here
-        description.zh: 在这里输入你的 border-radius 值
         type: variable-text
         default: ''
 	- 
 		id: callout-title-color
 		title: callout title color
-        title.zh: 标注标题颜色
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2482,31 +2104,24 @@ settings:
     - 
 		id: callout-title-padding
 		title: callout title padding
-        title.zh: 标注标题边距
         description: Accepts any CSS padding value
-        description.zh: 接受任何 CSS padding 值
 		type: variable-text
 		default: ''
     - 
 		id: callout-title-size
 		title: callout title size
-        title.zh: 标注标题大小
         description: Accepts any CSS font-size value
-        description.zh: 接受任何 CSS font-size 值
 		type: variable-text
 		default: ''
     - 
 		id: callout-content-padding
 		title: callout content padding
-        title.zh: 标注内容边距
         description: Accepts any CSS padding value
-        description.zh: 接受任何 CSS padding 值
 		type: variable-text
 		default: ''
     - 
 		id: callout-content-background
 		title: callout content background
-        title.zh: 标注内容背景
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2515,27 +2130,22 @@ settings:
     - 
         id: callout-content-radius
         title: callout content radius
-        title.zh: 标注内容圆角
         description: Input your border-radius value here
-        description.zh: 在这里输入你的 border-radius 值
         type: variable-text
         default: ''
     - 
         id: Embeds
         title: Embeds
-        title.zh: 内嵌文档
         type: heading
         collapsed: true
         level: 3
     - 
         id: seamless-embeds
         title: seamless embeds
-        title.zh: 无缝嵌入
         type: class-toggle
     - 
         id: embed-background
         title: embed background
-        title.zh: 内嵌文档 背景
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2544,60 +2154,47 @@ settings:
     - 
         id: embed-padding
         title: embed padding
-        title.zh: 内嵌文档 padding
         description: Input any CSS padding value
-        description.zh: 输入任意 CSS padding 值
         type: variable-text
         default: ''
     - 
         id: embed-border-radius
         title: embed border radius
-        title.zh: 内嵌文档 圆角半径
         description: Input any CSS border-radius value
-        description.zh: 输入任意 CSS border-radius 值
         type: variable-text
         default: ''
     - 
         id: embed-font-style
         title: embed font style
-        title.zh: 内嵌文档 字体风格
         description: Input any CSS font-style value
-        description.zh: 输入任意 CSS font-style 值
         type: variable-text
         default: ''
     - 
         id: embed-max-height
         title: embed max height
-        title.zh: 内嵌文档 最大高度
         description: Input any CSS height value
-        description.zh: 输入任意 CSS height 值
         type: variable-text
         default: ''
     - 
         id: Checkbox
         title: Checkbox
-        title.zh: 复选框
         type: heading
         collapsed: true
         level: 3
     -
         id: disable-alternative-checkboxes
         title: Disable Alternative Checkboxes
-        title.zh: 禁用备用复选框
         description: Disable this if you are using your own implementation via a CSS Snippet.
         type: class-toggle
     -
         id: checkbox-radius
         title: checkbox radius
-        title.zh: 复选框 圆角半径
         description: Input any CSS border-radius value
-        description.zh: 输入任意 CSS border-radius 值
         type: variable-text
         default: '6px'
     - 
 		id: checkbox-marker-color
 		title: checkbox marker color
-        title.zh: 复选框标记颜色
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2606,7 +2203,6 @@ settings:
     - 
 		id: checkbox-color
 		title: checkbox color
-        title.zh: 复选框颜色
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2615,7 +2211,6 @@ settings:
     - 
 		id: checkbox-color-hover
 		title: checkbox color (hover)
-        title.zh: 复选框颜色（鼠标悬停时）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2624,7 +2219,6 @@ settings:
     - 
 		id: checkbox-border-color
 		title: checkbox border color
-        title.zh: 复选框边框颜色
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2633,7 +2227,6 @@ settings:
     - 
 		id: checkbox-border-color-hover
 		title: checkbox border color (hover)
-        title.zh: 复选框边框颜色（鼠标悬停时）
 		type: variable-themed-color
 		opacity: true
 		format: hex
@@ -2651,12 +2244,10 @@ settings:
     - 
         id: card-layout-pad-open
         title: Enable card layout (pad only)
-        title.zh: 开启卡片式布局（平板端）
         type: class-toggle
     - 
         id: drawer-phone-full-width
         title: Side drawer full screen (phone only)
-        title.zh: 侧边抽屉全屏（手机端）
         type: class-toggle
 
 */
@@ -2675,12 +2266,10 @@ settings:
     - 
         id: DB-table-full-width-off
         title: Disable full width table
-        title.zh: 关闭 全宽表格
         type: class-toggle
     - 
         id: DB-table-bg-color
         title: background color
-        title.zh: 背景颜色
         type: class-select
         allowEmpty: false
         default: DB-table-bg-color-default
@@ -2700,7 +2289,6 @@ settings:
     - 
         id: Projects-bg-color
         title: background color
-        title.zh: 背景颜色
         type: class-select
         allowEmpty: false
         default: Projects-bg-color-default
@@ -2720,7 +2308,6 @@ settings:
     - 
         id: colorful-checkbox
         title: colorful checkbox
-        title.zh: 多彩选框
         type: class-toggle
 
 
@@ -4683,8 +4270,8 @@ body.is-mobile:not(.new-tab-text-btn-restore) .workspace-leaf-content[data-type=
     -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' viewBox='0 0 80 80'%3E%3Cg fill='%23000' opacity='.16'%3E%3Cellipse cx='30' cy='25' rx='6.2' ry='17' transform='rotate(-11 30 25)'/%3E%3Cellipse cx='50' cy='25' rx='6.2' ry='17' transform='rotate(11 50 25)'/%3E%3Cpath d='M19.5 54c0-10.5 8.7-17 20.5-17s20.5 6.5 20.5 17c0 9.5-8.5 15-20.5 15s-20.5-5.5-20.5-15Z'/%3E%3C/g%3E%3C/svg%3E");
 }
 
-.new-tab-image-old .workspace-leaf-content[data-type="empty"] .empty-state::before {
-    -webkit-mask-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' fill='none' viewBox='0 0 240 240'%3e%3cg fill='black' clip-path='url(%23a)'%3e%3cpath fill-opacity='.25' fill-rule='evenodd' d='M67.793 61.072A80.673 80.673 0 0 1 95.85 45.667v32.798H75.54l-7.748-17.393Zm-28.703 58.26a3.98 3.98 0 0 0 2.737-.18l4.546-2.025 7.425 52.553C44.474 156.487 39 140.377 39 123c0-1.23.03-2.453.09-3.668Zm60.322 73.005h-21.3c12.038 7.29 26.13 11.535 41.198 11.655-8.453-.24-15.81-4.852-19.898-11.655Zm62.476 0c-12.038 7.29-26.131 11.535-41.198 11.655 8.453-.24 15.81-4.852 19.898-11.655h21.3Zm28.049-28.454C196.972 151.883 201 137.91 201 123c0-1.747-.053-3.472-.165-5.19l-14.918-5.43v9.293h3.128c3.622 0 6.405 3.202 5.895 6.787l-5.003 35.423Zm-22.312-85.418H147.15v-31.8a80.945 80.945 0 0 1 26.385 15.548l-5.91 16.252Z' clip-rule='evenodd'/%3e%3cpath fill-opacity='.4' d='M185.917 112.38v9.293H100.83a5.96 5.96 0 0 1-5.895-5.115l-1.47-10.403a5.947 5.947 0 0 0-5.895-5.115h-5.31a3.954 3.954 0 0 0 1.215-4.748L75.54 78.466h20.31v17.46a3.945 3.945 0 0 0 3.945 3.945h43.41a3.945 3.945 0 0 0 3.945-3.945v-17.46h20.475l-7.237 19.882-.173.48a3.936 3.936 0 0 0 2.355 5.055l23.347 8.498Zm-67.312-57.855s-4.23-8.648-5.76-12.21c-.277-.637-.465-1.117-.525-1.35 0 0-.285-.72-1.298-.72-1.012 0-1.267.645-1.267.645-.083.3-.36.968-.765 1.86-1.74 3.833-5.745 11.775-5.745 11.775-.36.742-1.245 1.44-1.245 1.943 0 .412.217.532.817.532h2.04c.6 0 .84-.12.84-.532 0-.503-.84-1.178-.84-1.943l1.321-2.76h6.697l1.32 2.76c0 .765-.84 1.44-.84 1.943 0 .412.21.532.84.532h4.823c.6 0 .839-.12.839-.532 0-.503-.915-1.2-1.252-1.943ZM106.822 50.4l2.693-5.737 2.708 5.737h-5.401Z'/%3e%3cg fill-opacity='.1'%3e%3cpath d='M135.315 40.958V29.123h-35.52a3.945 3.945 0 0 0-3.945 3.945v62.857a3.945 3.945 0 0 0 3.945 3.945h43.41a3.945 3.945 0 0 0 3.945-3.945V40.958h-11.835Zm-32.07 13.567s4.005-7.942 5.745-11.775c.405-.892.683-1.56.765-1.86 0 0 .263-.645 1.268-.645s1.297.72 1.297.72c.06.232.248.712.525 1.35 1.53 3.563 5.76 12.21 5.76 12.21.338.742 1.253 1.44 1.253 1.943 0 .412-.24.532-.84.532h-4.823c-.63 0-.84-.12-.84-.532 0-.503.84-1.178.84-1.943l-1.32-2.76h-6.697l-1.32 2.76c0 .765.839 1.44.839 1.943 0 .412-.239.532-.839.532h-2.04c-.6 0-.818-.12-.818-.532 0-.503.885-1.2 1.245-1.943ZM141 93h-39v-2.25h39V93Zm0-9h-39v-2.25h39V84Zm0-9h-39v-2.25h39V75Zm0-9h-39v-2.25h39V66Zm0-9h-18v-2.25h18V57Zm0-9h-18v-2.25h18V48Z'/%3e%3cpath d='m109.515 44.663-2.693 5.737h5.401l-2.708-5.737Z'/%3e%3c/g%3e%3cpath fill-opacity='.3' d='m67.823 76.245-4.808-10.808-3.428-7.694a4.49 4.49 0 0 0-2.505-2.37 4.458 4.458 0 0 0-3.442.09L26.235 67.665a4.51 4.51 0 0 0-2.28 5.94l8.235 18.502a4.502 4.502 0 0 0 5.94 2.28l7.402-3.292L57 85.987l8.543-3.802a4.492 4.492 0 0 0 2.647-3.72 4.43 4.43 0 0 0-.367-2.22Zm-5.715-7.313 1.83 4.118-8.91 3.96-.66-1.485-1.17-2.625 4.957-2.205 3.945-1.762h.008Zm-2.753-6.165 1.83 4.11-8.903 3.968-1.83-4.11 8.903-3.968Zm-8.212 11.048 1.71 3.855.12.255-.405.18L43.38 82.2l-1.83-4.11 9.593-4.275Zm-10.508 2.22-1.83-4.11 9.593-4.275 1.83 4.11-9.593 4.275Zm13.92-18.517c.292-.128.608-.196.915-.196.278 0 .547.053.81.15a2.22 2.22 0 0 1 1.245 1.185l.915 2.056-8.902 3.967-1.83-4.118 6.847-3.044Zm-8.91 3.967 1.837 4.11-9.592 4.275-1.837-4.118 9.592-4.267ZM26.01 72.69a2.236 2.236 0 0 1-.045-1.718 2.258 2.258 0 0 1 1.185-1.252l6.848-3.052 1.837 4.117-8.91 3.968-.915-2.063Zm1.83 4.118 8.91-3.968 1.83 4.11-8.91 3.968-1.83-4.11Zm4.575 10.274-1.83-4.11 8.91-3.967 1.83 4.11-8.91 3.968Zm4.8 5.25a2.235 2.235 0 0 1-1.718.046 2.258 2.258 0 0 1-1.252-1.186l-.915-2.054 8.91-3.968 1.83 4.11-6.855 3.052Zm9.712-4.327-.802.36-1.83-4.11 6.12-2.722 3.473-1.553 1.83 4.117-8.79 3.908Zm18.998-9.54a2.224 2.224 0 0 1-1.297 1.665l-6.855 3.053-.383-.863-1.447-3.255 8.91-3.96.915 2.055c.187.428.232.877.157 1.305Z'/%3e%3cpath fill-opacity='.2' d='M57.525 58.657a2.22 2.22 0 0 0-1.245-1.184 2.313 2.313 0 0 0-.81-.15c-.307 0-.623.067-.915.194l-6.847 3.045 1.83 4.118 8.902-3.968-.915-2.055Zm-21.472 7.095 1.837 4.118 9.593-4.275-1.838-4.11-9.593 4.267ZM27.15 69.72c-.547.248-.967.69-1.185 1.252a2.236 2.236 0 0 0 .045 1.718l.915 2.063 8.91-3.968-1.837-4.117-6.848 3.052Z'/%3e%3cpath fill-opacity='.1' d='M83.475 96.293 75.54 78.465l-7.748-17.393-6.675-15-10.814 4.816-4.816-10.816-32.444 14.445a3.943 3.943 0 0 0-1.995 5.205l25.567 57.428a3.957 3.957 0 0 0 2.475 2.183c.87.255 1.837.217 2.737-.181l4.546-2.024-.893-6.308-4.133 1.838-.922-2.055 4.733-2.108-.098-.667c-.503-3.585 2.273-6.788 5.895-6.788h10.95l14.153-6.3.914 2.055-9.532 4.245h14.82a3.954 3.954 0 0 0 1.215-4.748Zm-65.01-35.018L41.078 51.21l.914 2.055L19.38 63.33l-.915-2.055Zm17.842 33.503a4.502 4.502 0 0 1-4.117-2.67l-8.235-18.503a4.51 4.51 0 0 1 2.28-5.94L53.64 55.462a4.458 4.458 0 0 1 3.443-.09 4.49 4.49 0 0 1 2.505 2.37l3.427 7.696 4.808 10.807a4.43 4.43 0 0 1 .367 2.22 4.492 4.492 0 0 1-2.647 3.72L57 85.987l-11.468 5.108-7.402 3.293c-.585.262-1.2.39-1.823.39ZM57 95.835l-15.443 6.877-3.877 1.726-.915-2.056 5.587-2.49L57 93.376l15.397-6.855.915 2.055L57 95.835Z'/%3e%3cpath fill-opacity='.05' d='m36.746 72.85-8.907 3.965 1.83 4.111 8.907-3.965-1.83-4.111Zm11.648-5.192L38.8 71.93l1.83 4.11 9.593-4.27-1.83-4.11Zm10.965-4.89-8.907 3.966 1.83 4.11 8.907-3.965-1.83-4.11ZM53.197 72.9l1.17 2.625.66 1.485 8.91-3.96-1.83-4.117H62.1l-3.945 1.762-4.958 2.205Zm-.629 5.205.404-.18-.12-.255-1.71-3.855-9.592 4.275 1.83 4.11 9.188-4.088v-.007Zm-13.08.91-8.907 3.966 1.83 4.11 8.908-3.965-1.83-4.11Zm2.752 6.155-8.91 3.968.915 2.054c.248.548.69.968 1.253 1.186.562.217 1.17.195 1.717-.046l6.855-3.052-1.83-4.11Zm8.175-3.645v.008l-6.12 2.722 1.83 4.11.803-.352v-.008l8.79-3.907-1.83-4.118-3.473 1.545Zm6.975.795.383.863 6.854-3.053a2.224 2.224 0 0 0 1.298-1.665c.075-.427.03-.877-.157-1.305l-.915-2.055-8.91 3.96 1.447 3.255Z'/%3e%3cpath fill-opacity='.1' d='m216.098 60.667 4.042-11.122-33.368-12.15a3.954 3.954 0 0 0-5.062 2.355l-3.78 10.388-4.395 12.075-5.91 16.252-7.237 19.882-.173.48a3.936 3.936 0 0 0 2.355 5.055l23.347 8.498 14.918 5.43 2.52.915a3.946 3.946 0 0 0 5.063-2.355l.172-.48 17.55-48.203 1.08-2.97-11.122-4.05ZM185.977 46.02l25.373 9.232-.773 2.115-25.372-9.232.772-2.115Zm17.663 65.49-3.653-1.328-14.07-5.122-18.922-6.885.765-2.115 18.157 6.607 13.62 4.951 4.875 1.777-.772 2.115Zm11.505-31.598-7.118 19.545a3.89 3.89 0 0 1-4.995 2.333l-5.407-1.965-11.708-4.267-12.202-4.44a3.884 3.884 0 0 1-2.333-4.995l2.783-7.658 4.223-11.603.105-.284a3.894 3.894 0 0 1 5.002-2.333l29.317 10.672a3.897 3.897 0 0 1 2.333 4.995Zm3.63-9.982L182.13 56.595l.765-2.115 36.653 13.335-.773 2.115Z'/%3e%3cpath fill-opacity='.25' d='m212.813 74.918-29.318-10.673a3.894 3.894 0 0 0-5.002 2.332l-.105.285-4.223 11.603-2.782 7.657a3.884 3.884 0 0 0 2.332 4.996l12.203 4.44 11.707 4.26 5.407 1.972a3.891 3.891 0 0 0 4.996-2.333l7.117-19.544a3.896 3.896 0 0 0-2.332-4.995Zm-31.763-3.953c.037-.105.083-.21.128-.308.037-.075.067-.15.112-.217.045-.082.09-.157.143-.233 0 0 .022-.03.03-.044.03-.045.06-.09.097-.128a2.55 2.55 0 0 1 .225-.255c.053-.06.113-.12.173-.165.052-.06.112-.105.172-.15.18-.135.375-.255.593-.36.825-.36 1.635-.398 2.49-.083.15.053.3.12.435.195.082.038.157.083.225.128.165.097.314.21.449.338a3.19 3.19 0 0 1 .586.712c.052.098.105.195.157.3.368.818.405 1.635.09 2.49-.308.855-.862 1.455-1.672 1.852-.053.023-.113.045-.165.068-.008.007-.015.007-.03.007-.068.03-.128.053-.196.076-.127.037-.247.075-.382.09-.09.022-.187.037-.277.044-.473.053-.945-.014-1.44-.195-.855-.307-1.455-.862-1.853-1.672-.367-.825-.405-1.635-.09-2.49Zm23.317 27.157-8.295-3.014-10.154-3.698-10.868-3.953 1.417-3.914 6.893-4.006.127-.075.593.66.593.66 2.752 3.068 2.76-1.313 10.635-5.07 6.863 11.543-3.316 9.112Z'/%3e%3cpath fill-opacity='.05' d='m207.682 89.01-3.315 9.112-8.295-3.014-10.155-3.698-10.867-3.953 1.417-3.914 6.893-4.006.127-.075.593.66.592.66 2.753 3.068 2.76-1.313 10.635-5.07 6.862 11.543Zm-20.527-15.825c-.308.855-.863 1.455-1.673 1.852-.052.023-.112.045-.165.068-.007.007-.015.007-.03.007-.067.03-.127.053-.195.076-.127.037-.247.075-.382.09-.09.022-.188.037-.278.044-.472.053-.945-.014-1.44-.195-.855-.307-1.455-.862-1.852-1.672-.368-.825-.405-1.635-.09-2.49.037-.105.082-.21.127-.308.03-.075.068-.15.113-.217.045-.082.09-.157.142-.233 0 0 .023-.03.03-.044.03-.045.06-.09.098-.128.067-.09.142-.172.225-.255.052-.06.112-.12.172-.165.053-.052.113-.105.173-.15.18-.135.375-.255.592-.36.825-.36 1.635-.398 2.49-.083.15.053.3.12.435.195.083.038.158.083.225.128.165.097.315.21.45.338.075.067.143.134.21.21.135.15.255.322.375.502.053.098.105.195.158.3.367.818.405 1.635.09 2.49Z'/%3e%3cpath fill-opacity='.3' d='M147.15 40.958h-11.835V29.13l11.835 11.828Zm-96.847 9.929 10.815-4.815-15.63-6 4.815 10.815ZM227.22 64.718l-11.122-4.05 4.042-11.123 7.08 15.172Z'/%3e%3cpath fill-opacity='.15' d='m194.94 128.46-5.002 35.422-3.3 23.333a5.949 5.949 0 0 1-5.895 5.123h-40.156c.12-.203.24-.398.353-.608A23.85 23.85 0 0 0 144 180c0-13.26-10.747-24-24-24s-24 10.74-24 24c0 4.26 1.11 8.265 3.06 11.73.112.21.233.405.352.608H62.167a5.96 5.96 0 0 1-5.895-5.123l-2.474-17.535-7.425-52.553-.893-6.307-.322-2.325-.098-.667c-.503-3.585 2.273-6.788 5.895-6.788H87.57a5.947 5.947 0 0 1 5.895 5.115l1.47 10.403a5.959 5.959 0 0 0 5.895 5.114h88.215c3.622 0 6.405 3.203 5.895 6.788Z'/%3e%3cpath fill-opacity='.4' d='M120 156c-13.253 0-24 10.74-24 24 0 4.26 1.11 8.265 3.06 11.73.112.21.233.405.352.608 4.088 6.802 11.446 11.414 19.898 11.654h1.38c8.452-.24 15.81-4.852 19.897-11.654.12-.203.24-.398.353-.608A23.85 23.85 0 0 0 144 180c0-13.26-10.747-24-24-24Zm13.65 35.73c-.173.21-.36.413-.547.608A17.928 17.928 0 0 1 120 198a17.908 17.908 0 0 1-13.095-5.662 8.574 8.574 0 0 1-.555-.608A17.935 17.935 0 0 1 102 180c0-9.945 8.062-18 18-18s18 8.055 18 18c0 4.485-1.635 8.58-4.35 11.73Z'/%3e%3cpath fill-opacity='.5' d='M120 162c-9.938 0-18 8.055-18 18 0 4.485 1.643 8.58 4.35 11.73.173.21.36.413.555.608A17.92 17.92 0 0 0 120 198a17.94 17.94 0 0 0 13.103-5.662c.187-.195.374-.398.547-.608A17.893 17.893 0 0 0 138 180c0-9.945-8.055-18-18-18Zm7.5 19.5h-6v6c0 .825-.675 1.5-1.5 1.5s-1.5-.675-1.5-1.5v-6h-6c-.825 0-1.5-.675-1.5-1.5s.675-1.5 1.5-1.5h6v-6a1.5 1.5 0 1 1 3 0v6h6a1.5 1.5 0 1 1 0 3Z'/%3e%3c/g%3e%3cdefs%3e%3cclipPath id='a'%3e%3cpath fill='white' d='M0 0h240v240H0z'/%3e%3c/clipPath%3e%3c/defs%3e%3c/svg%3e");
+body {
+    --new-tab-image: none;
 }
 
 .new-tab-image-customize .workspace-leaf-content[data-type="empty"] .empty-state::before {
@@ -4702,19 +4289,6 @@ body.is-mobile:not(.new-tab-text-btn-restore) .workspace-leaf-content[data-type=
 
 .new-tab-image-none .workspace-leaf-content[data-type="empty"] .empty-state-title {
     display: block;
-}
-
-body {
-    --new-tab-image: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2280%22%20height%3D%2280%22%20fill%3D%22none%22%20viewBox%3D%220%200%2080%2080%22%3E%3Cg%20filter%3D%22url(%23a)%22%3E%3Cpath%20fill%3D%22%23000%22%20fill-opacity%3D%22.26%22%20d%3D%22M51.894%2060.617c-.291%202.162-2.41%203.85-4.515%203.267-3-.825-6.474-2.112-9.6-2.352l-4.79-.362a3.163%203.163%200%200%201-2.042-.95l-8.254-8.483a3.15%203.15%200%200%201-.616-3.49S27.18%2037.053%2027.37%2036.47c.19-.582.886-5.66%201.298-8.388a3.153%203.153%200%200%201%201.011-1.875l9.765-8.767a3.165%203.165%200%200%201%204.597.394l8.202%2010.4c.464.59.702%201.32.706%202.07.009%201.97.172%206.016%201.263%208.621%201.062%202.535%203.01%205.272%204.03%206.619.39.517.45%201.216.12%201.773a138.06%20138.06%200%200%201-4.15%206.54c-1.386%202.063-2.028%204.613-2.318%206.761Z%22%2F%3E%3C%2Fg%3E%3Cpath%20fill%3D%22%230E0E0E%22%20d%3D%22M51.602%2060.187c-.292%202.171-2.417%203.867-4.528%203.282-3.008-.829-6.491-2.122-9.626-2.362l-4.803-.365a3.168%203.168%200%200%201-2.048-.953l-8.277-8.523a3.168%203.168%200%200%201-.618-3.504S26.82%2036.515%2027.01%2035.93c.19-.585.888-5.686%201.301-8.427a3.17%203.17%200%200%201%201.015-1.883l9.79-8.807a3.17%203.17%200%200%201%204.61.396l8.226%2010.448c.465.59.704%201.326.707%202.078.01%201.98.173%206.043%201.268%208.66%201.064%202.547%203.018%205.296%204.04%206.65a1.6%201.6%200%200%201%20.12%201.78%20137.46%20137.46%200%200%201-4.16%206.57c-1.39%202.072-2.034%204.634-2.325%206.792Z%22%2F%3E%3Cpath%20fill%3D%22url(%23b)%22%20d%3D%22M31.489%2060.433c3.844-7.804%203.736-13.395%202.1-17.384-1.505-3.672-4.304-5.988-6.51-7.425-.047.208-.115.41-.202.605l-5.175%2011.532a3.168%203.168%200%200%200%20.618%203.505l8.277%208.523c.26.267.562.484.892.644Z%22%2F%3E%3Cpath%20fill%3D%22url(%23c)%22%20d%3D%22M47.075%2063.469c2.11.585%204.235-1.11%204.527-3.282.252-1.869.769-4.041%201.806-5.936-2.38-5.121-5.256-7.777-8.41-8.954-3.339-1.246-6.987-.835-10.684.063.826%203.76.331%208.673-2.82%2015.073.358.174.75.28%201.154.309%200%200%202.275.191%204.98.383%202.705.191%206.73%201.59%209.447%202.344Z%22%2F%3E%3Cpath%20fill%3D%22url(%23d)%22%20d%3D%22M41.95%2044.595c1.038.108%202.056.332%203.047.702%203.154%201.177%206.032%203.833%208.411%208.954.16-.292.333-.578.519-.855a138.877%20138.877%200%200%200%204.16-6.57%201.603%201.603%200%200%200-.12-1.78c-1.022-1.354-2.976-4.103-4.04-6.65-1.095-2.617-1.258-6.68-1.267-8.66a3.377%203.377%200%200%200-.708-2.079L43.727%2017.21a3.198%203.198%200%200%200-.136-.162c.603%201.978.562%203.569.19%205.015-.345%201.341-.975%202.558-1.641%203.843-.223.43-.45.87-.672%201.323-.884%201.806-1.68%203.85-1.798%206.592-.118%202.74.444%206.179%202.28%2010.774Z%22%2F%3E%3Cpath%20fill%3D%22url(%23e)%22%20d%3D%22M41.948%2044.594c-1.835-4.595-2.398-8.033-2.28-10.774.118-2.742.915-4.786%201.798-6.592.222-.454.45-.893.673-1.324.665-1.285%201.295-2.501%201.64-3.842.373-1.447.414-3.038-.19-5.017a3.17%203.17%200%200%200-4.472-.232l-9.792%208.807a3.17%203.17%200%200%200-1.014%201.883l-1.192%207.902a3.182%203.182%200%200%201-.04.218c2.206%201.438%205.006%203.754%206.511%207.426.294.717.54%201.486.72%202.31%202.6-.632%205.177-1.022%207.638-.765Z%22%2F%3E%3Cg%20fill-rule%3D%22evenodd%22%20clip-rule%3D%22evenodd%22%3E%3Cpath%20fill%3D%22url(%23f)%22%20d%3D%22M39.687%2033.638c-.118%202.72.221%205.839%202.053%2010.424l-.575-.052c-1.643-4.785-2.001-7.238-1.881-9.995.12-2.758%201.01-4.879%201.899-6.688.225-.458.75-1.319.974-1.75.665-1.28%201.108-1.955%201.488-3.124.53-1.633.416-2.406.355-3.176.422%202.783-1.178%205.202-2.388%207.667-.882%201.795-1.807%203.976-1.925%206.694Z%22%2F%3E%3Cpath%20fill%3D%22url(%23g)%22%20d%3D%22M34.131%2043.25c.217.502.422.907.552%201.529l-.48.108c-.2-.726-.354-1.242-.63-1.865-1.654-3.902-4.309-5.91-6.478-7.381%202.62%201.41%205.31%203.616%207.036%207.608Z%22%2F%3E%3Cpath%20fill%3D%22url(%23h)%22%20d%3D%22M34.71%2045.27c.917%204.264-.105%209.683-3.118%2014.95%202.518-5.22%203.74-10.234%202.723-14.866l.396-.085Z%22%2F%3E%3Cpath%20fill%3D%22url(%23i)%22%20d%3D%22M45.11%2044.888c4.94%201.848%206.842%205.908%208.264%209.294-1.756-3.546-4.197-7.462-8.441-8.915-3.23-1.106-5.957-.975-10.619.083l-.104-.462c4.948-1.128%207.535-1.26%2010.9%200Z%22%2F%3E%3C%2Fg%3E%3Cdefs%3E%3CradialGradient%20id%3D%22b%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientTransform%3D%22matrix(-5.44827%20-20.95522%2013.96424%20-3.63065%2031.076%2059.662)%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.44%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23333%22%20stop-opacity%3D%22.52%22%2F%3E%3C%2FradialGradient%3E%3CradialGradient%20id%3D%22c%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientTransform%3D%22matrix(-9.24927%20-16.1868%2016.18663%20-9.24917%2047.535%2064.623)%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23565656%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23151515%22%20stop-opacity%3D%22.71%22%2F%3E%3C%2FradialGradient%3E%3CradialGradient%20id%3D%22d%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientTransform%3D%22matrix(4.6468%20-35.22462%2026.02364%203.433%2049.53%2050.76)%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%237E7E7E%22%20stop-opacity%3D%22.91%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%231E1E1E%22%20stop-opacity%3D%22.6%22%2F%3E%3C%2FradialGradient%3E%3CradialGradient%20id%3D%22e%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientTransform%3D%22matrix(13.14708%20-30.29344%2020.65904%208.96583%2034.531%2046.293)%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23D7D7D7%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23414141%22%2F%3E%3C%2FradialGradient%3E%3CradialGradient%20id%3D%22f%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientTransform%3D%22matrix(-3.34584%2015.42817%20-10.40357%20-2.25617%2044.882%2027.895)%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23fff%22%20stop-opacity%3D%220%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.17%22%2F%3E%3C%2FradialGradient%3E%3CradialGradient%20id%3D%22g%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientTransform%3D%22matrix(8.17858%208.27172%20-17.61805%2017.41967%2026.387%2036.445)%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.2%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.44%22%2F%3E%3C%2FradialGradient%3E%3CradialGradient%20id%3D%22h%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientTransform%3D%22rotate(80.202%20-7.323%2041.856)%20scale(13.634%2028.9518)%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.12%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.35%22%2F%3E%3C%2FradialGradient%3E%3CradialGradient%20id%3D%22i%22%20cx%3D%220%22%20cy%3D%220%22%20r%3D%221%22%20gradientTransform%3D%22rotate(-152.296%2033.168%2019.977)%20scale(20.7745%2065.377)%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.21%22%2F%3E%3Cstop%20offset%3D%22.467%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.19%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23fff%22%20stop-opacity%3D%22.29%22%2F%3E%3C%2FradialGradient%3E%3Cfilter%20id%3D%22a%22%20width%3D%2239.273%22%20height%3D%2249.867%22%20x%3D%2220.551%22%20y%3D%2215.381%22%20color-interpolation-filters%3D%22sRGB%22%20filterUnits%3D%22userSpaceOnUse%22%3E%3CfeFlood%20flood-opacity%3D%220%22%20result%3D%22BackgroundImageFix%22%2F%3E%3CfeBlend%20in%3D%22SourceGraphic%22%20in2%3D%22BackgroundImageFix%22%20mode%3D%22normal%22%20result%3D%22shape%22%2F%3E%3CfeGaussianBlur%20result%3D%22effect1_foregroundBlur_3584_482%22%20stdDeviation%3D%22.624%22%2F%3E%3C%2Ffilter%3E%3C%2Fdefs%3E%3C%2Fsvg%3E");
-}
-
-.new-tab-image-customize .workspace-leaf-content[data-type="empty"] .empty-state::before {
-    background-color: unset;
-    background-size: contain;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-image: var(--new-tab-image);
-    -webkit-mask: unset;
 }
 
 .workspace-leaf-content[data-type="empty"] .empty-state-container {
@@ -5561,7 +5135,6 @@ body {
 .text-align-justify .markdown-source-view.mod-cm6 .cm-line:not(.HyperMD-codeblock),
 .text-align-justify .markdown-preview-view p {
     text-align: justify;
-    text-justify: auto;
 }
 
 
@@ -5694,7 +5267,6 @@ body:not(.heading-indicator-off) .is-live-preview .HyperMD-header .cm-fold-indic
     inset-inline-start: -1.35rem;
     top: auto;
     bottom: 0;
-    height: 1.3em;
     height: 1lh;
     width: calc(1.35rem + var(--heading-badge-width) - 0.35rem);
     margin: 0;
@@ -6638,7 +6210,8 @@ body:not(.disable-alternative-checkboxes):not(.tasks) .markdown-preview-view ul 
 body:not(.disable-alternative-checkboxes):not(.tasks) .markdown-source-view.mod-cm6 .HyperMD-task-line[data-task]:is([data-task="-"]),
 body:not(.disable-alternative-checkboxes):not(.tasks) li[data-task="-"].task-list-item.is-checked {
     color: var(--text-faint);
-    text-decoration: line-through solid var(--text-faint) 1px
+    text-decoration-line: line-through;
+    text-decoration-color: var(--text-faint);
 }
 
 
@@ -7058,7 +6631,7 @@ body {
 .css-settings-manager:not(.codeblock-style-customize) .markdown-rendered pre ::selection,
 .css-settings-manager:not(.codeblock-style-customize) .markdown-source-view.mod-cm6 .code-block-flair:hover,
 .css-settings-manager:not(.codeblock-style-customize) .markdown-rendered button.copy-code-button:hover {
-    background-color: hsl(from var(--code-normal) h s l / 20%);
+    background-color: color-mix(in srgb, var(--code-normal) 20%, transparent);
 }
 
 .markdown-source-view.mod-cm6 .code-block-flair,
