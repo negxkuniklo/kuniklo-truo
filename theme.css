@@ -2265,7 +2265,7 @@ settings:
         type: class-toggle
     - 
         id: kuniklo-mobile-drawer-off
-        title: Hide rabbit icon in left drawer header
+        title: Hide rabbit silhouette in left drawer
         type: class-toggle
     - 
         id: kuniklo-mobile-prompt-off
@@ -3579,20 +3579,24 @@ body:not(.is-mobile).theme-dark .workspace-tabs:not(.mod-stacked) .workspace-tab
 }
 
 /* Kuniklo-Truo: carrot silhouette for the mobile tab switcher close button */
-body:not(.kuniklo-mobile-carrot-off) .mobile-tab .close-button svg.svg-icon > * {
+body:not(.kuniklo-mobile-carrot-off) :is(.mobile-tab, .mobile-tab-zoom-button) .close-button svg.svg-icon > * {
     display: none;
 }
 
-body:not(.kuniklo-mobile-carrot-off) .mobile-tab .close-button svg.svg-icon {
+body:not(.kuniklo-mobile-carrot-off) :is(.mobile-tab, .mobile-tab-zoom-button) .close-button svg.svg-icon {
     background-color: currentColor;
     -webkit-mask-size: contain;
+    mask-size: contain;
     -webkit-mask-position: center;
+    mask-position: center;
     -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
     -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' viewBox='0 0 16 16'%3E%3Cpath fill='black' d='M2.4 13.6c-.4-.4-.2-1 .2-1.6l4-6.2c.7-1.1 2.2-1.2 3.2-.2l.6.6c1 1 .9 2.5-.2 3.2l-6.2 4c-.6.4-1.2.6-1.6.2Zm7.2-8.4c.1-1.8.8-3.1 1.6-2.9.7.2.2 1.8-.7 3l-.9-.1Zm.8.4c1.2-1.4 2.8-2.3 3.3-1.6.5.7-.9 1.9-2.7 2.3l-.6-.7Zm.4.8c1.5-.2 3 .1 2.9.9-.1.8-1.7.4-3-.2l.1-.7Z'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' viewBox='0 0 16 16'%3E%3Cpath fill='black' d='M2.4 13.6c-.4-.4-.2-1 .2-1.6l4-6.2c.7-1.1 2.2-1.2 3.2-.2l.6.6c1 1 .9 2.5-.2 3.2l-6.2 4c-.6.4-1.2.6-1.6.2Zm7.2-8.4c.1-1.8.8-3.1 1.6-2.9.7.2.2 1.8-.7 3l-.9-.1Zm.8.4c1.2-1.4 2.8-2.3 3.3-1.6.5.7-.9 1.9-2.7 2.3l-.6-.7Zm.4.8c1.5-.2 3 .1 2.9.9-.1.8-1.7.4-3-.2l.1-.7Z'/%3E%3C/svg%3E");
     transition: background-color 0.16s ease, transform 0.16s ease;
 }
 
-body:not(.kuniklo-mobile-carrot-off) .mobile-tab .close-button:active svg.svg-icon {
+body:not(.kuniklo-mobile-carrot-off) :is(.mobile-tab, .mobile-tab-zoom-button) .close-button:active svg.svg-icon {
     background-color: #e58f4d;
     transform: rotate(-10deg) scale(1.08);
 }
@@ -3605,9 +3609,13 @@ body:not(.kuniklo-mobile-carrot-off) .mobile-tab .close-button:active svg.svg-ic
 .workspace-tab-header-inner-close-button svg.svg-icon {
     background-color: var(--icon-color);
     -webkit-mask-size: contain;
+    mask-size: contain;
     -webkit-mask-position: center;
+    mask-position: center;
     -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
     -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' viewBox='0 0 16 16'%3E%3Cpath fill='black' d='M2.4 13.6c-.4-.4-.2-1 .2-1.6l4-6.2c.7-1.1 2.2-1.2 3.2-.2l.6.6c1 1 .9 2.5-.2 3.2l-6.2 4c-.6.4-1.2.6-1.6.2Zm7.2-8.4c.1-1.8.8-3.1 1.6-2.9.7.2.2 1.8-.7 3l-.9-.1Zm.8.4c1.2-1.4 2.8-2.3 3.3-1.6.5.7-.9 1.9-2.7 2.3l-.6-.7Zm.4.8c1.5-.2 3 .1 2.9.9-.1.8-1.7.4-3-.2l.1-.7Z'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' viewBox='0 0 16 16'%3E%3Cpath fill='black' d='M2.4 13.6c-.4-.4-.2-1 .2-1.6l4-6.2c.7-1.1 2.2-1.2 3.2-.2l.6.6c1 1 .9 2.5-.2 3.2l-6.2 4c-.6.4-1.2.6-1.6.2Zm7.2-8.4c.1-1.8.8-3.1 1.6-2.9.7.2.2 1.8-.7 3l-.9-.1Zm.8.4c1.2-1.4 2.8-2.3 3.3-1.6.5.7-.9 1.9-2.7 2.3l-.6-.7Zm.4.8c1.5-.2 3 .1 2.9.9-.1.8-1.7.4-3-.2l.1-.7Z'/%3E%3C/svg%3E");
     transition: background-color 0.16s ease, transform 0.16s ease;
 }
 
@@ -4312,11 +4320,16 @@ body.is-mobile:not(.new-tab-text-btn-restore) .workspace-leaf-content[data-type=
     content: "";
     width: 100%;
     height: 30%;
+    min-height: 96px;
     background-color: var(--icon-color);
     -webkit-mask-size: contain;
+    mask-size: contain;
     -webkit-mask-position: center;
+    mask-position: center;
     -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
     -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' viewBox='0 0 80 80'%3E%3Cg fill='%23000' opacity='.16'%3E%3Cellipse cx='30' cy='25' rx='6.2' ry='17' transform='rotate(-11 30 25)'/%3E%3Cellipse cx='50' cy='25' rx='6.2' ry='17' transform='rotate(11 50 25)'/%3E%3Cpath d='M19.5 54c0-10.5 8.7-17 20.5-17s20.5 6.5 20.5 17c0 9.5-8.5 15-20.5 15s-20.5-5.5-20.5-15Z'/%3E%3C/g%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' viewBox='0 0 80 80'%3E%3Cg fill='%23000' opacity='.16'%3E%3Cellipse cx='30' cy='25' rx='6.2' ry='17' transform='rotate(-11 30 25)'/%3E%3Cellipse cx='50' cy='25' rx='6.2' ry='17' transform='rotate(11 50 25)'/%3E%3Cpath d='M19.5 54c0-10.5 8.7-17 20.5-17s20.5 6.5 20.5 17c0 9.5-8.5 15-20.5 15s-20.5-5.5-20.5-15Z'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 body {
@@ -4825,9 +4838,13 @@ body.kuniklo-empty-rabbit-off {
     height: 48px;
     background-color: var(--icon-color);
     -webkit-mask-size: contain;
+    mask-size: contain;
     -webkit-mask-position: center;
+    mask-position: center;
     -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
     -webkit-mask-image: var(--empty-state-image);
+    mask-image: var(--empty-state-image);
 }
 
 
@@ -6894,11 +6911,11 @@ svg {
     background-color: var(--background-primary);
 }
 
-.mobile-navbar {
+body:not(.has-native-chrome) .mobile-navbar {
     box-shadow: 0px 0px 8px hsla(var(--accent-h), 18%, 80%, 0.2), 0px 0px 6px hsla(var(--accent-h), 18%, 80%, 0.1);
 }
 
-.theme-dark .mobile-navbar {
+body.theme-dark:not(.has-native-chrome) .mobile-navbar {
     box-shadow: 0px -1px 0px var(--divider-color);
 }
 
@@ -7011,7 +7028,7 @@ svg {
     border-radius: 0px;
 }
 
-/* Kuniklo-Truo: mobile rabbit & moon motifs */
+/* Kuniklo-Truo: mobile rabbit & moon motifs (Obsidian 1.16+ native interface compatible) */
 
 /* 1. Bottom navbar: rabbit & carrot sitting on the top edge (replaces desktop status bar accent) */
 body:not(.kuniklo-mobile-navbar-off).is-phone .mobile-navbar::before {
@@ -7021,21 +7038,40 @@ body:not(.kuniklo-mobile-navbar-off).is-phone .mobile-navbar::before {
     right: 22px;
     width: 40px;
     height: 16px;
+    visibility: visible;
     opacity: 0.72;
     pointer-events: none;
     z-index: 2;
     background-repeat: no-repeat;
     background-position: center bottom;
     background-size: contain;
+    transition: opacity 0.2s ease-in-out;
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 18' fill='none'%3E%3Cg fill='%23b4b8c8'%3E%3Ccircle cx='4.8' cy='13.2' r='2'/%3E%3Cpath d='M6.2 15.4c0-4.2 2.8-6.4 6.6-6.4 2.5 0 4.2 1.2 4.8 3.1l.8 3.3H6.2Z'/%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M17.4 6c2.2 0 3.8 1.3 3.8 3s-1.6 3-3.8 3-3.6-1.3-3.6-3 1.4-3 3.6-3Zm1.4 2.1a.7.7 0 1 0 0 1.4.7.7 0 0 0 0-1.4Z'/%3E%3Cpath d='M15 6.8C13.6 4.2 13.1 2 14.3 1.5c1.1-.4 2.2 1.9 2.6 4.8L15 6.8Zm1.6-.2c-.6-2.8-.4-5.1.8-5.1 1.1 0 1.6 2.4 1.2 5.1h-2Z'/%3E%3C/g%3E%3Cpath d='M28.2 14.6c-.3.3 0 .7.4.5l7.5-3.6c1.2-.6 1.5-2 .6-2.9-.9-.9-2.3-.6-2.9.6l-5.6 5.4Z' fill='%23d98a4e'/%3E%3Cpath d='M32.4 10.6l1.3 1.2m-3.2.6l1 1' stroke='%23ffffff' stroke-opacity='.35' stroke-width='.9' stroke-linecap='round'/%3E%3Cpath d='M36.1 8.5c.8-2 2.2-3.4 3-3 .6.3-.5 1.8-1.9 3.1m-.5.5c1.8-1.4 3.9-1.8 4.3-1 .3.7-1.7 1.4-3.8 1.6m-.6.1c1.7.2 3.4 1 3.2 1.7-.2.6-1.8-.3-3.3-1.1' stroke='%237ea87e' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
 }
 
-/* 2. Left drawer header: minimalist rabbit silhouette next to vault name */
-body:not(.kuniklo-mobile-drawer-off).is-mobile .workspace-drawer.mod-left .workspace-drawer-header-name {
+/* Native floating toolbar (Obsidian 1.16+): sit cleanly above the floating pill without overlapping FAB */
+body:not(.kuniklo-mobile-navbar-off).has-native-chrome.is-phone .mobile-navbar::before {
+    bottom: calc(100% + 2px);
+    left: 22px;
+    right: auto;
+    opacity: 0.78;
+}
+
+/* Hide together with hidden nav or when side drawers are open */
+body:not(.kuniklo-mobile-navbar-off).is-phone.is-hidden-nav .mobile-navbar::before,
+body:not(.kuniklo-mobile-navbar-off).has-native-chrome.is-phone .app-container:has(.workspace.is-primary-sidedock-open, .workspace.is-secondary-sidedock-open) .mobile-navbar::before {
+    opacity: 0;
+}
+
+/* 2. Left drawer: minimalist rabbit silhouette */
+/* Legacy web drawer & tablets: inline next to vault name in drawer header */
+body:not(.kuniklo-mobile-drawer-off).is-mobile:not(.has-native-chrome) .workspace-drawer.mod-left .workspace-drawer-header-name,
+body:not(.kuniklo-mobile-drawer-off).is-tablet .workspace-drawer.mod-left .workspace-drawer-header-name {
     align-items: center;
 }
 
-body:not(.kuniklo-mobile-drawer-off).is-mobile .workspace-drawer.mod-left .workspace-drawer-header-name::before {
+body:not(.kuniklo-mobile-drawer-off).is-mobile:not(.has-native-chrome) .workspace-drawer.mod-left .workspace-drawer-header-name::before,
+body:not(.kuniklo-mobile-drawer-off).is-tablet .workspace-drawer.mod-left .workspace-drawer-header-name::before {
     content: "";
     display: inline-block;
     flex-shrink: 0;
@@ -7046,14 +7082,49 @@ body:not(.kuniklo-mobile-drawer-off).is-mobile .workspace-drawer.mod-left .works
     opacity: 0.72;
     pointer-events: none;
     -webkit-mask-size: contain;
+    mask-size: contain;
     -webkit-mask-position: center;
+    mask-position: center;
     -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
     -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' viewBox='0 0 80 80'%3E%3Cg fill='%23000'%3E%3Cellipse cx='30' cy='25' rx='6.2' ry='17' transform='rotate(-11 30 25)'/%3E%3Cellipse cx='50' cy='25' rx='6.2' ry='17' transform='rotate(11 50 25)'/%3E%3Cpath d='M19.5 54c0-10.5 8.7-17 20.5-17s20.5 6.5 20.5 17c0 9.5-8.5 15-20.5 15s-20.5-5.5-20.5-15Z'/%3E%3C/g%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' viewBox='0 0 80 80'%3E%3Cg fill='%23000'%3E%3Cellipse cx='30' cy='25' rx='6.2' ry='17' transform='rotate(-11 30 25)'/%3E%3Cellipse cx='50' cy='25' rx='6.2' ry='17' transform='rotate(11 50 25)'/%3E%3Cpath d='M19.5 54c0-10.5 8.7-17 20.5-17s20.5 6.5 20.5 17c0 9.5-8.5 15-20.5 15s-20.5-5.5-20.5-15Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Native interface (Obsidian 1.16+): drawer header is rendered natively, so display a subtle rabbit watermark inside the drawer webview above the bottom bar */
+body:not(.kuniklo-mobile-drawer-off).has-native-chrome.is-phone .workspace-drawer.mod-left .workspace-drawer-inner::after {
+    content: "";
+    position: absolute;
+    inset-inline-end: 16px;
+    bottom: calc(var(--safe-area-inset-bottom) + 18px);
+    width: 56px;
+    height: 56px;
+    background-color: var(--icon-color);
+    opacity: 0.16;
+    pointer-events: none;
+    z-index: 2;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' viewBox='0 0 80 80'%3E%3Cg fill='%23000'%3E%3Cellipse cx='30' cy='25' rx='6.2' ry='17' transform='rotate(-11 30 25)'/%3E%3Cellipse cx='50' cy='25' rx='6.2' ry='17' transform='rotate(11 50 25)'/%3E%3Cpath d='M19.5 54c0-10.5 8.7-17 20.5-17s20.5 6.5 20.5 17c0 9.5-8.5 15-20.5 15s-20.5-5.5-20.5-15Z'/%3E%3C/g%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' fill='none' viewBox='0 0 80 80'%3E%3Cg fill='%23000'%3E%3Cellipse cx='30' cy='25' rx='6.2' ry='17' transform='rotate(-11 30 25)'/%3E%3Cellipse cx='50' cy='25' rx='6.2' ry='17' transform='rotate(11 50 25)'/%3E%3Cpath d='M19.5 54c0-10.5 8.7-17 20.5-17s20.5 6.5 20.5 17c0 9.5-8.5 15-20.5 15s-20.5-5.5-20.5-15Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+body:not(.kuniklo-mobile-drawer-off).has-native-chrome.is-phone.is-android .workspace-drawer.mod-left.has-native-bottom-bar .workspace-drawer-inner::after {
+    bottom: calc(var(--safe-area-inset-bottom) + 86px);
+}
+
+body:not(.kuniklo-mobile-drawer-off).has-native-chrome.is-phone:not(.is-android) .workspace-drawer.mod-left .workspace-drawer-inner::after {
+    bottom: calc(var(--native-toolbar-clearance, 76px) + 18px);
 }
 
 /* 3. Quick switcher / command palette: rabbit peeking out of the burrow (Truo) — phone, tablet & desktop */
 body:not(.kuniklo-mobile-prompt-off) .prompt {
-    overflow: visible;
+    overflow: visible !important;
+    clip-path: none;
 }
 
 body:not(.kuniklo-mobile-prompt-off) .prompt > .prompt-results {
@@ -7070,7 +7141,7 @@ body:not(.kuniklo-mobile-prompt-off) .prompt::before {
     width: 48px;
     height: 30px;
     pointer-events: none;
-    z-index: 2;
+    z-index: 3;
     background-repeat: no-repeat;
     background-position: center bottom;
     background-size: contain;
@@ -7078,7 +7149,17 @@ body:not(.kuniklo-mobile-prompt-off) .prompt::before {
     background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 30' fill='none'%3E%3Cellipse cx='17.5' cy='11.5' rx='3.4' ry='9.8' transform='rotate(-11 17.5 11.5)' fill='%23b4b8c8'/%3E%3Cellipse cx='17.7' cy='12' rx='1.4' ry='5.6' transform='rotate(-11 17.7 12)' fill='%237d8296' opacity='.55'/%3E%3Cellipse cx='30.5' cy='11.5' rx='3.4' ry='9.8' transform='rotate(11 30.5 11.5)' fill='%23b4b8c8'/%3E%3Cellipse cx='30.3' cy='12' rx='1.4' ry='5.6' transform='rotate(11 30.3 12)' fill='%237d8296' opacity='.55'/%3E%3Cpath d='M11 30c0-7.2 5.6-12.2 13-12.2s13 5 13 12.2H11Z' fill='%23b4b8c8'/%3E%3Ccircle cx='19.2' cy='24.2' r='1.45' fill='%23232530'/%3E%3Ccircle cx='28.8' cy='24.2' r='1.45' fill='%23232530'/%3E%3Cellipse cx='24' cy='26.5' rx='1.3' ry='.9' fill='%23d98a4e' opacity='.85'/%3E%3Cellipse cx='11.5' cy='28.6' rx='3.3' ry='2.1' fill='%23c7cbd8'/%3E%3Cellipse cx='36.5' cy='28.6' rx='3.3' ry='2.1' fill='%23c7cbd8'/%3E%3C/svg%3E");
 }
 
-/* 4. Note header: subtle crescent moon accent next to note title */
+/* Native sheet fallback: avoid top-edge viewport clipping when prompt opens inside a native sheet */
+body:not(.kuniklo-mobile-prompt-off).is-native-sheet .prompt::before {
+    top: 6px;
+    bottom: auto;
+    right: 16px;
+    width: 40px;
+    height: 25px;
+    opacity: 0.58;
+}
+
+/* 4. Note header: subtle crescent moon accent */
 body:not(.kuniklo-mobile-header-moon-off).is-phone .view-header-title-container::before {
     content: "";
     display: inline-block;
@@ -7090,9 +7171,38 @@ body:not(.kuniklo-mobile-header-moon-off).is-phone .view-header-title-container:
     opacity: 0.65;
     pointer-events: none;
     -webkit-mask-size: contain;
+    mask-size: contain;
     -webkit-mask-position: center;
+    mask-position: center;
     -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
     -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' viewBox='0 0 16 16'%3E%3Cpath fill='black' d='M11.9 10.6A4.9 4.9 0 0 1 5.4 4.1a5.1 5.1 0 1 0 6.5 6.5Z'/%3E%3C/svg%3E");
+    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' viewBox='0 0 16 16'%3E%3Cpath fill='black' d='M11.9 10.6A4.9 4.9 0 0 1 5.4 4.1a5.1 5.1 0 1 0 6.5 6.5Z'/%3E%3C/svg%3E");
+}
+
+/* When inline title is enabled on mobile, Obsidian hides .view-header-title-container;
+   keep the container visible as a non-interactive crescent slot while keeping header text hidden */
+body:not(.kuniklo-mobile-header-moon-off).is-phone .workspace-leaf-content[data-type="markdown"].show-inline-title .view-header-title-container {
+    display: flex;
+    justify-content: center;
+    padding-inline: 0;
+    pointer-events: none;
+}
+
+body:not(.kuniklo-mobile-header-moon-off).has-native-chrome.is-phone.is-android .workspace-leaf-content[data-type="markdown"].show-inline-title .view-header-title-container {
+    padding-inline-end: max(48px, var(--native-header-actions-width, 48px));
+}
+
+body:not(.kuniklo-mobile-header-moon-off).is-phone .workspace-leaf-content[data-type="markdown"].show-inline-title .view-header-title-container > .view-header-title-parent,
+body:not(.kuniklo-mobile-header-moon-off).is-phone .workspace-leaf-content[data-type="markdown"].show-inline-title .view-header-title-container > .view-header-title {
+    display: none;
+}
+
+body:not(.kuniklo-mobile-header-moon-off).is-phone .workspace-leaf-content[data-type="markdown"].show-inline-title .view-header-title-container::before {
+    width: 15px;
+    height: 15px;
+    margin-inline-end: 0;
+    opacity: 0.72;
 }
 
 
